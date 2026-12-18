@@ -107,6 +107,13 @@ public:
 	{
 		int vl = glGetUniformLocation(ID, name.c_str());
 		glUniform4f(vl, 0.0f, value, 0.0f, 1.0f);
+
+		// glUniform1f(glGetUniformLocation(ID, name.c_str()), value);
+	}
+
+	void setVec2(const std::string &name, float x, float y) const
+	{
+		glUniform2f(glGetUniformLocation(ID, name.c_str()), x, y);
 	}
 
 	void setMat4(const std::string &name, glm::mat4 mat)

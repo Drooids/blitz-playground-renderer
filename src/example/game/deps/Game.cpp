@@ -37,6 +37,8 @@ Camera camera(glm::vec3(0.0f, 0.0f, 5.0f));
 bool Game::init(const char* title, int xpos, int ypos, int width,
 	int height, int flags)
 {
+	// Init before creating a window
+	SetOpenGLAttributes();
 
 	if(SDL_Init(SDL_INIT_EVERYTHING) == 0) {
 
@@ -52,8 +54,6 @@ bool Game::init(const char* title, int xpos, int ypos, int width,
 			// m_pRenderer = SDL_CreateRenderer(m_pWindow, -1, 0);
 
 			m_mainContext = SDL_GL_CreateContext(m_pWindow);
-
-			SetOpenGLAttributes();
 
 			// This makes our buffer swap syncronized with the monitor's vertical refresh
 			SDL_GL_SetSwapInterval(1);
@@ -207,6 +207,56 @@ bool Game::init(const char* title, int xpos, int ypos, int width,
 	} else
 		return false;
 
+	m_width = width; m_height = height;
+
+	m_fxaaShader = new Shader("graphics/shaders/fxaa.vs", "graphics/shaders/fxaa.fs");
+	m_fxaaShader->use();
+	m_fxaaShader->setInt("screenTexture", 0);
+
+	// Fullscreen quad (pos.xy, uv.xy)
+	float quad[] = {
+		-1.0f,  1.0f,  0.0f, 1.0f,
+		-1.0f, -1.0f,  0.0f, 0.0f,
+		 1.0f, -1.0f,  1.0f, 0.0f,
+
+		-1.0f,  1.0f,  0.0f, 1.0f,
+		 1.0f, -1.0f,  1.0f, 0.0f,
+		 1.0f,  1.0f,  1.0f, 1.0f
+	};
+	glGenVertexArrays(1, &m_quadVAO);
+	glGenBuffers(1, &m_quadVBO);
+	glBindVertexArray(m_quadVAO);
+	glBindBuffer(GL_ARRAY_BUFFER, m_quadVBO);
+	glBufferData(GL_ARRAY_BUFFER, sizeof(quad), quad, GL_STATIC_DRAW);
+	glEnableVertexAttribArray(0);
+	glVertexAttribPointer(0, 2, GL_FLOAT, GL_FALSE, 4 * sizeof(float), (void*)0);
+	glEnableVertexAttribArray(1);
+	glVertexAttribPointer(1, 2, GL_FLOAT, GL_FALSE, 4 * sizeof(float), (void*)(2 * sizeof(float)));
+
+	// Framebuffer
+	glGenFramebuffers(1, &m_fbo);
+	glBindFramebuffer(GL_FRAMEBUFFER, m_fbo);
+
+	glGenTextures(1, &m_fboTexture);
+	glBindTexture(GL_TEXTURE_2D, m_fboTexture);
+	glTexImage2D(GL_TEXTURE_2D, 0, GL_RGB, width, height, 0, GL_RGB, GL_UNSIGNED_BYTE, NULL);
+	glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_LINEAR);
+	glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
+	glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_CLAMP_TO_EDGE);
+	glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE);
+	glFramebufferTexture2D(GL_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, m_fboTexture, 0);
+
+	glGenRenderbuffers(1, &m_rbo);
+	glBindRenderbuffer(GL_RENDERBUFFER, m_rbo);
+	glRenderbufferStorage(GL_RENDERBUFFER, GL_DEPTH24_STENCIL8, width, height);
+	glFramebufferRenderbuffer(GL_FRAMEBUFFER, GL_DEPTH_STENCIL_ATTACHMENT, GL_RENDERBUFFER, m_rbo);
+
+	if (glCheckFramebufferStatus(GL_FRAMEBUFFER) != GL_FRAMEBUFFER_COMPLETE)
+		std::cout << "ERROR::FRAMEBUFFER not complete\n";
+
+	glBindFramebuffer(GL_FRAMEBUFFER, 0);
+	glBindVertexArray(0);
+
 	m_bRunning = true;
 
 	return true;
@@ -226,11 +276,25 @@ bool Game::SetOpenGLAttributes()
 	// You may need to change this to 16 or 32 for your system
 	SDL_GL_SetAttribute(SDL_GL_DOUBLEBUFFER, 1);
 
+	// MSAA
+	SDL_GL_SetAttribute(SDL_GL_MULTISAMPLEBUFFERS, 1);
+	SDL_GL_SetAttribute(SDL_GL_MULTISAMPLESAMPLES, 4);
+
 	return true;
 }
 
 void Game::render()
 {
+	// ---- Pass 1: scene -> FBO ----
+
+	glBindFramebuffer(GL_FRAMEBUFFER, m_fbo);
+	glEnable(GL_DEPTH_TEST);
+	glClearColor(0.2f, 0.3f, 0.3f, 1.0f);
+	glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
+
+	// Camera
+	// Texture
+
 	glClearColor(0.2f, 0.3f, 0.3f, 1.0f);
 	glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
 
@@ -281,6 +345,19 @@ void Game::render()
 
 	// Use the renderer of the state machine...
 	// m_pGameStateMachine->render();
+
+	// ---- Pass 2: FBO -> screen through FXAA ----
+	glBindFramebuffer(GL_FRAMEBUFFER, 0);
+	glDisable(GL_DEPTH_TEST);
+	glClear(GL_COLOR_BUFFER_BIT);
+
+	m_fxaaShader->use();
+	m_fxaaShader->setVec2("inverseScreenSize", 1.0f / m_width, 1.0f / m_height);
+
+	glBindVertexArray(m_quadVAO);
+	glActiveTexture(GL_TEXTURE0);
+	glBindTexture(GL_TEXTURE_2D, m_fboTexture);
+	glDrawArrays(GL_TRIANGLES, 0, 6);
 
 	SDL_GL_SwapWindow(m_pWindow);
 }

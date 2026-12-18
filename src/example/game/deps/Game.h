@@ -106,7 +106,16 @@ private:
 	// OpenGL
 	int glewExperimental;
 
+	// Texture shader
+
 	Shader* m_shader;
+
+	// Fxaa shader
+
+	Shader* m_fxaaShader;
+	unsigned int m_fbo, m_fboTexture, m_rbo;
+	unsigned int m_quadVAO, m_quadVBO;
+	int m_width, m_height;
 
 	// Other
 
