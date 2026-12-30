@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\imgui-subbuild\CMakeFiles\a23904ab092cfee41861671150fd2b46\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{A3092CF3-1950-3B3B-B800-DD9983B1C356}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

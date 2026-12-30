@@ -1,0 +1,14 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/cmake_install.cmake",
+		"C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-build/cmake_install.cmake",
+		"C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/glm-build/cmake_install.cmake",
+		"C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/glm-build/glm/cmake_install.cmake",
+		"C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/third_party/cmake_install.cmake",
+		"C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/engine/cmake_install.cmake",
+		"C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/sandbox/cmake_install.cmake",
+		"C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/tests/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

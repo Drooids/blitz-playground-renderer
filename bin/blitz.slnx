@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Solution>
+	<Configurations>
+		<BuildType Name="Debug"/>
+		<BuildType Name="Release"/>
+		<BuildType Name="MinSizeRel"/>
+		<BuildType Name="RelWithDebInfo"/>
+		<Platform Name="x64"/>
+	</Configurations>
+	<Project Path="_deps/sdl3-build/SDL3-static.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="7e50ec90-a4e9-303e-ade5-8f417a7c2bfe">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="engine/blitz_core.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="76da782e-12dc-3613-a0c2-63dbe4900177">
+		<BuildDependency Project="_deps/sdl3-build/SDL3-static.vcxproj"/>
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="third_party/glad.vcxproj"/>
+	</Project>
+	<Project Path="engine/blitz_gui.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="4715a9c3-9b2f-35d5-99a1-ba4d4eae8c82">
+		<BuildDependency Project="_deps/sdl3-build/SDL3-static.vcxproj"/>
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="engine/blitz_core.vcxproj"/>
+		<BuildDependency Project="third_party/glad.vcxproj"/>
+		<BuildDependency Project="imgui.vcxproj"/>
+	</Project>
+	<Project Path="engine/blitz_math.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="c6ab52cd-62e1-339c-b904-d65907698683">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="third_party/glad.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="86afdcfc-4108-3487-b93d-405788c39c4a">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="imgui.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="cb0b807f-b28e-3340-a7b1-06cc19d5b08d">
+		<BuildDependency Project="_deps/sdl3-build/SDL3-static.vcxproj"/>
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="sandbox/sandbox.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="dca844bd-e534-3fb2-966f-52831acca9bd">
+		<BuildDependency Project="_deps/sdl3-build/SDL3-static.vcxproj"/>
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="engine/blitz_core.vcxproj"/>
+		<BuildDependency Project="engine/blitz_gui.vcxproj"/>
+		<BuildDependency Project="engine/blitz_math.vcxproj"/>
+		<BuildDependency Project="third_party/glad.vcxproj"/>
+		<BuildDependency Project="imgui.vcxproj"/>
+	</Project>
+	<Project Path="tests/test_math.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="5d347815-b2b1-34d5-9482-2cfa02121e1b">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="engine/blitz_math.vcxproj"/>
+	</Project>
+	<Folder Name="/CMakePredefinedTargets/">
+		<Project Path="ALL_BUILD.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="07a4bb04-f700-3348-813e-8d2e9c0104d6" DefaultStartup="true">
+			<BuildDependency Project="_deps/sdl3-build/SDL3-static.vcxproj"/>
+			<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+			<BuildDependency Project="engine/blitz_core.vcxproj"/>
+			<BuildDependency Project="engine/blitz_gui.vcxproj"/>
+			<BuildDependency Project="engine/blitz_math.vcxproj"/>
+			<BuildDependency Project="third_party/glad.vcxproj"/>
+			<BuildDependency Project="imgui.vcxproj"/>
+			<BuildDependency Project="sandbox/sandbox.vcxproj"/>
+			<BuildDependency Project="tests/test_math.vcxproj"/>
+			<Build Solution="Debug|*" Project="false"/>
+			<Build Solution="Release|*" Project="false"/>
+			<Build Solution="MinSizeRel|*" Project="false"/>
+			<Build Solution="RelWithDebInfo|*" Project="false"/>
+		</Project>
+		<Project Path="RUN_TESTS.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="32bd6700-d6d0-3f15-b48c-68da26b29275">
+			<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+			<Build Solution="Debug|*" Project="false"/>
+			<Build Solution="Release|*" Project="false"/>
+			<Build Solution="MinSizeRel|*" Project="false"/>
+			<Build Solution="RelWithDebInfo|*" Project="false"/>
+		</Project>
+		<Project Path="ZERO_CHECK.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="07f8160d-056a-387c-ad4f-918078003adf"/>
+	</Folder>
+</Solution>

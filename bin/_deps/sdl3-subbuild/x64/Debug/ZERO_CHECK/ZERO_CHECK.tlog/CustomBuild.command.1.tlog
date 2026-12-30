@@ -1,0 +1,10 @@
+^C:\USERS\GUEST\DOWNLOADS\BLITZ-ENGINE-SCAFFOLD\BLITZ\BIN\_DEPS\SDL3-SUBBUILD\CMAKEFILES\C067AA85300916641E3478D26459DE1C\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild -BC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/sdl3-populate.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

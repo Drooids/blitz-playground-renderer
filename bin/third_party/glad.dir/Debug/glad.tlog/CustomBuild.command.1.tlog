@@ -1,0 +1,10 @@
+^C:\USERS\GUEST\DOWNLOADS\BLITZ-ENGINE-SCAFFOLD\BLITZ\THIRD_PARTY\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz -BC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin --check-stamp-file C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/third_party/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
