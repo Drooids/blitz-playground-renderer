@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "test_math.dir\\Debug\\test_math.cpp.obj.dt.obj",
+            "outputs": [
+                "test_math.dir\\Debug\\test_math.cpp.obj.dt.module.json",
+                "test_math.dir\\Debug\\test_math.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

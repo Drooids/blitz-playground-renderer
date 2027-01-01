@@ -57,6 +57,14 @@ Use this if you prefer the CMake window. Presets are meant for the other options
 - `ctest` reports **`math` Failed, 0 / 18 passed**. This is on purpose: the math library is
   empty stubs and you will write it. See [modules/math.md](modules/math.md).
 
+## Running the tests
+
+    ctest --preset windows-debug --output-on-failure
+
+- `-L unit` runs only the fast tests that need nothing special; `-L gl` runs the ones that need OpenGL (hidden window).
+- `-R math` runs tests whose name contains "math".
+- The three math/file tests may be red until you write or fix the code they check. Details: [testing.md](testing.md).
+
 ## Sanitizers (bug catchers)
 
 `cmake --preset windows-debug-asan` builds with AddressSanitizer, which catches memory mistakes

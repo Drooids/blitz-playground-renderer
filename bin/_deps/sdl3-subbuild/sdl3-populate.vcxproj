@@ -10,7 +10,7 @@
     </ProjectConfiguration>
   </ItemGroup>
   <PropertyGroup Label="Globals">
-    <ProjectGuid>{38E91FDE-6C11-3CEA-9ABE-7C0B3C09A3CF}</ProjectGuid>
+    <ProjectGuid>{2FF7B6EA-DF3A-34DF-9D45-A2D527882EE2}</ProjectGuid>
     <Keyword>Win32Proj</Keyword>
     <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
     <Platform>x64</Platform>
@@ -46,13 +46,13 @@
     </Midl>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\CMakeFiles\acfb1cf68c94caf161da15ff8d332b84\sdl3-populate-mkdir.rule">
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\dfec254a2b01d4c38dd2cc575c506f6a\sdl3-populate-mkdir.rule">
       <BuildInParallel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</BuildInParallel>
       <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Creating directories for 'sdl3-populate'</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/sdl3-populate-prefix/tmp/sdl3-populate-mkdirs.cmake
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/sdl3-populate-prefix/tmp/sdl3-populate-mkdirs.cmake
 if %errorlevel% neq 0 goto :cmEnd
-"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/Debug/sdl3-populate-mkdir
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/Debug/sdl3-populate-mkdir
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -61,21 +61,21 @@ exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
       <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-mkdir</Outputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-mkdir</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
     </CustomBuild>
   </ItemGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\CMakeFiles\acfb1cf68c94caf161da15ff8d332b84\sdl3-populate-download.rule">
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\dfec254a2b01d4c38dd2cc575c506f6a\sdl3-populate-download.rule">
       <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Performing download step (git clone) for 'sdl3-populate'</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
-cd C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps
+cd C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps
 if %errorlevel% neq 0 goto :cmEnd
 C:
 if %errorlevel% neq 0 goto :cmEnd
-"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/sdl3-populate-prefix/tmp/sdl3-populate-gitclone.cmake
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/sdl3-populate-prefix/tmp/sdl3-populate-gitclone.cmake
 if %errorlevel% neq 0 goto :cmEnd
-"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/Debug/sdl3-populate-download
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/Debug/sdl3-populate-download
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -83,20 +83,20 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\sdl3-populate-gitinfo.txt;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-mkdir;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-download</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\sdl3-populate-gitinfo.txt;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-mkdir;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-download</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
     </CustomBuild>
   </ItemGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\CMakeFiles\acfb1cf68c94caf161da15ff8d332b84\sdl3-populate-update.rule">
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\dfec254a2b01d4c38dd2cc575c506f6a\sdl3-populate-update.rule">
       <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Performing update step for 'sdl3-populate'</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
-cd C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-src
+cd C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-src
 if %errorlevel% neq 0 goto :cmEnd
 C:
 if %errorlevel% neq 0 goto :cmEnd
-"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/sdl3-populate-prefix/tmp/sdl3-populate-gitupdate.cmake
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/sdl3-populate-prefix/tmp/sdl3-populate-gitupdate.cmake
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -104,19 +104,19 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\tmp\sdl3-populate-gitupdate.cmake;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\sdl3-populate-update-info.txt;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-download;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-update</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\tmp\sdl3-populate-gitupdate.cmake;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\sdl3-populate-update-info.txt;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-download;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-update</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
       <VerifyInputsAndOutputsExist Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</VerifyInputsAndOutputsExist>
     </CustomBuild>
   </ItemGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\CMakeFiles\acfb1cf68c94caf161da15ff8d332b84\sdl3-populate-patch.rule">
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\dfec254a2b01d4c38dd2cc575c506f6a\sdl3-populate-patch.rule">
       <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">No patch step for 'sdl3-populate'</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
 "C:\Program Files\CMake\bin\cmake.exe" -E echo_append
 if %errorlevel% neq 0 goto :cmEnd
-"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/Debug/sdl3-populate-patch
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/Debug/sdl3-populate-patch
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -124,24 +124,24 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\sdl3-populate-patch-info.txt;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-update;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-patch</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\sdl3-populate-patch-info.txt;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-update;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-patch</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
       <VerifyInputsAndOutputsExist Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</VerifyInputsAndOutputsExist>
     </CustomBuild>
   </ItemGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\CMakeFiles\acfb1cf68c94caf161da15ff8d332b84\sdl3-populate-configure.rule">
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\dfec254a2b01d4c38dd2cc575c506f6a\sdl3-populate-configure.rule">
       <BuildInParallel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</BuildInParallel>
       <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">No configure step for 'sdl3-populate'</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
-cd C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-build
+cd C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-build
 if %errorlevel% neq 0 goto :cmEnd
 C:
 if %errorlevel% neq 0 goto :cmEnd
 "C:\Program Files\CMake\bin\cmake.exe" -E echo_append
 if %errorlevel% neq 0 goto :cmEnd
-"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/Debug/sdl3-populate-configure
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/Debug/sdl3-populate-configure
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -149,23 +149,23 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\tmp\sdl3-populate-cfgcmd.txt;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-patch;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-configure</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\tmp\sdl3-populate-cfgcmd.txt;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-patch;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-configure</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
     </CustomBuild>
   </ItemGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\CMakeFiles\acfb1cf68c94caf161da15ff8d332b84\sdl3-populate-build.rule">
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\dfec254a2b01d4c38dd2cc575c506f6a\sdl3-populate-build.rule">
       <BuildInParallel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</BuildInParallel>
       <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">No build step for 'sdl3-populate'</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
-cd C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-build
+cd C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-build
 if %errorlevel% neq 0 goto :cmEnd
 C:
 if %errorlevel% neq 0 goto :cmEnd
 "C:\Program Files\CMake\bin\cmake.exe" -E echo_append
 if %errorlevel% neq 0 goto :cmEnd
-"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/Debug/sdl3-populate-build
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/Debug/sdl3-populate-build
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -173,23 +173,23 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-configure;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-build</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-configure;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-build</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
     </CustomBuild>
   </ItemGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\CMakeFiles\acfb1cf68c94caf161da15ff8d332b84\sdl3-populate-install.rule">
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\dfec254a2b01d4c38dd2cc575c506f6a\sdl3-populate-install.rule">
       <BuildInParallel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</BuildInParallel>
       <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">No install step for 'sdl3-populate'</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
-cd C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-build
+cd C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-build
 if %errorlevel% neq 0 goto :cmEnd
 C:
 if %errorlevel% neq 0 goto :cmEnd
 "C:\Program Files\CMake\bin\cmake.exe" -E echo_append
 if %errorlevel% neq 0 goto :cmEnd
-"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/Debug/sdl3-populate-install
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/Debug/sdl3-populate-install
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -197,23 +197,23 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-build;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-install</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-build;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-install</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
     </CustomBuild>
   </ItemGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\CMakeFiles\acfb1cf68c94caf161da15ff8d332b84\sdl3-populate-test.rule">
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\dfec254a2b01d4c38dd2cc575c506f6a\sdl3-populate-test.rule">
       <BuildInParallel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</BuildInParallel>
       <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">No test step for 'sdl3-populate'</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
-cd C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-build
+cd C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-build
 if %errorlevel% neq 0 goto :cmEnd
 C:
 if %errorlevel% neq 0 goto :cmEnd
 "C:\Program Files\CMake\bin\cmake.exe" -E echo_append
 if %errorlevel% neq 0 goto :cmEnd
-"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/Debug/sdl3-populate-test
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/Debug/sdl3-populate-test
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -221,21 +221,21 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-install;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-test</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-install;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-test</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
     </CustomBuild>
   </ItemGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\CMakeFiles\f4a162587e1e73c97bcece1141da6f5b\sdl3-populate-complete.rule">
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\9e3c0a1fd037163090b9ab9f0f3e4281\sdl3-populate-complete.rule">
       <BuildInParallel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</BuildInParallel>
       <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Completed 'sdl3-populate'</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/CMakeFiles/Debug
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/CMakeFiles/Debug
 if %errorlevel% neq 0 goto :cmEnd
-"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/CMakeFiles/Debug/sdl3-populate-complete
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/CMakeFiles/Debug/sdl3-populate-complete
 if %errorlevel% neq 0 goto :cmEnd
-"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/Debug/sdl3-populate-done
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/sdl3-populate-prefix/src/sdl3-populate-stamp/Debug/sdl3-populate-done
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -243,14 +243,14 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-install;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-mkdir;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-download;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-update;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-patch;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-configure;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-build;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-test;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\CMakeFiles\Debug\sdl3-populate-complete</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-install;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-mkdir;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-download;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-update;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-patch;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-configure;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-build;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\src\sdl3-populate-stamp\Debug\sdl3-populate-test;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\Debug\sdl3-populate-complete</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
       <VerifyInputsAndOutputsExist Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</VerifyInputsAndOutputsExist>
     </CustomBuild>
   </ItemGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\CMakeFiles\c067aa85300916641e3478d26459de1c\sdl3-populate.rule">
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\c9880db7fb5c0f0070f5606e1d7410a9\sdl3-populate.rule">
       <BuildInParallel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</BuildInParallel>
       <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'"></Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
@@ -260,18 +260,18 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\CMakeFiles\Debug\sdl3-populate-complete;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\CMakeFiles\sdl3-populate</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\Debug\sdl3-populate-complete;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\sdl3-populate</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
       <VerifyInputsAndOutputsExist Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</VerifyInputsAndOutputsExist>
     </CustomBuild>
   </ItemGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\CMakeLists.txt">
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeLists.txt">
       <UseUtf8Encoding>Always</UseUtf8Encoding>
-      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild -BC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild --check-stamp-file C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild -BC:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild --check-stamp-file C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -279,19 +279,19 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeDetermineSystem.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeSystem.cmake.in;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\PatchInfo.txt.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\RepositoryInfo.txt.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\UpdateInfo.txt.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\cfgcmd.txt.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\gitclone.cmake.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\gitupdate.cmake.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\mkdirs.cmake.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\shared_internal_commands.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\WindowsPaths.cmake;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\CMakeFiles\4.5.2\CMakeSystem.cmake;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\tmp\sdl3-populate-mkdirs.cmake;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\CMakeFiles\generate.stamp</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\PatchInfo.txt.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\RepositoryInfo.txt.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\UpdateInfo.txt.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\cfgcmd.txt.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\gitclone.cmake.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\gitupdate.cmake.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\mkdirs.cmake.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\shared_internal_commands.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\WindowsPaths.cmake;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\4.5.2\CMakeSystem.cmake;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\sdl3-populate-prefix\tmp\sdl3-populate-mkdirs.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
     </CustomBuild>
   </ItemGroup>
   <ItemGroup>
-    <None Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\CMakeFiles\sdl3-populate">
+    <None Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\sdl3-populate">
     </None>
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>
-    <ProjectReference Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-subbuild\ZERO_CHECK.vcxproj">
-      <Project>{C8FAC7C5-401C-34B6-BEC5-4E7B896BDDB4}</Project>
+    <ProjectReference Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\ZERO_CHECK.vcxproj">
+      <Project>{DC4382F5-6A7B-3ACA-B854-61C6BB887A9A}</Project>
       <Name>ZERO_CHECK</Name>
       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>

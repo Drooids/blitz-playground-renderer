@@ -1,6 +1,6 @@
-^C:\USERS\GUEST\DOWNLOADS\BLITZ-ENGINE-SCAFFOLD\BLITZ\SANDBOX\CMAKELISTS.TXT
+^C:\USERS\GUEST\DOCUMENTS\GITHUB\BLITZ-PLAYGROUND-RENDERER\SANDBOX\CMAKELISTS.TXT
 setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz -BC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin --check-stamp-file C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/sandbox/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Documents/GitHub/blitz-playground-renderer -BC:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin --check-stamp-file C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/sandbox/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone

@@ -2,37 +2,37 @@
 	"sources" : 
 	[
 		{
-			"file" : "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/imgui-subbuild/CMakeFiles/imgui-populate"
+			"file" : "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/imgui-subbuild/CMakeFiles/imgui-populate"
 		},
 		{
-			"file" : "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/imgui-subbuild/CMakeFiles/a23904ab092cfee41861671150fd2b46/imgui-populate.rule"
+			"file" : "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/imgui-subbuild/CMakeFiles/74f0a39162b53954f7f79165c4735c35/imgui-populate.rule"
 		},
 		{
-			"file" : "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/imgui-subbuild/CMakeFiles/d2c32fab25e4d88f77c4c36164563a2d/imgui-populate-complete.rule"
+			"file" : "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/imgui-subbuild/CMakeFiles/5bb4a61078c7faafc69cef6390685f04/imgui-populate-complete.rule"
 		},
 		{
-			"file" : "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/imgui-subbuild/CMakeFiles/2b0d2140d0a48d5d41bb73850fb62616/imgui-populate-build.rule"
+			"file" : "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/imgui-subbuild/CMakeFiles/d51aae80fcaa3d23558bff82c02d9cf8/imgui-populate-build.rule"
 		},
 		{
-			"file" : "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/imgui-subbuild/CMakeFiles/2b0d2140d0a48d5d41bb73850fb62616/imgui-populate-configure.rule"
+			"file" : "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/imgui-subbuild/CMakeFiles/d51aae80fcaa3d23558bff82c02d9cf8/imgui-populate-configure.rule"
 		},
 		{
-			"file" : "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/imgui-subbuild/CMakeFiles/2b0d2140d0a48d5d41bb73850fb62616/imgui-populate-download.rule"
+			"file" : "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/imgui-subbuild/CMakeFiles/d51aae80fcaa3d23558bff82c02d9cf8/imgui-populate-download.rule"
 		},
 		{
-			"file" : "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/imgui-subbuild/CMakeFiles/2b0d2140d0a48d5d41bb73850fb62616/imgui-populate-install.rule"
+			"file" : "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/imgui-subbuild/CMakeFiles/d51aae80fcaa3d23558bff82c02d9cf8/imgui-populate-install.rule"
 		},
 		{
-			"file" : "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/imgui-subbuild/CMakeFiles/2b0d2140d0a48d5d41bb73850fb62616/imgui-populate-mkdir.rule"
+			"file" : "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/imgui-subbuild/CMakeFiles/d51aae80fcaa3d23558bff82c02d9cf8/imgui-populate-mkdir.rule"
 		},
 		{
-			"file" : "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/imgui-subbuild/CMakeFiles/2b0d2140d0a48d5d41bb73850fb62616/imgui-populate-patch.rule"
+			"file" : "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/imgui-subbuild/CMakeFiles/d51aae80fcaa3d23558bff82c02d9cf8/imgui-populate-patch.rule"
 		},
 		{
-			"file" : "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/imgui-subbuild/CMakeFiles/2b0d2140d0a48d5d41bb73850fb62616/imgui-populate-test.rule"
+			"file" : "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/imgui-subbuild/CMakeFiles/d51aae80fcaa3d23558bff82c02d9cf8/imgui-populate-test.rule"
 		},
 		{
-			"file" : "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/imgui-subbuild/CMakeFiles/2b0d2140d0a48d5d41bb73850fb62616/imgui-populate-update.rule"
+			"file" : "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/imgui-subbuild/CMakeFiles/d51aae80fcaa3d23558bff82c02d9cf8/imgui-populate-update.rule"
 		}
 	],
 	"target" : 

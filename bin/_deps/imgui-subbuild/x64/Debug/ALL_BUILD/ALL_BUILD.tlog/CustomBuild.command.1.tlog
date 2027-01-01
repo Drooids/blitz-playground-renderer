@@ -1,6 +1,6 @@
-^C:\USERS\GUEST\DOWNLOADS\BLITZ-ENGINE-SCAFFOLD\BLITZ\BIN\_DEPS\IMGUI-SUBBUILD\CMAKELISTS.TXT
+^C:\USERS\GUEST\DOCUMENTS\GITHUB\BLITZ-PLAYGROUND-RENDERER\BIN\_DEPS\IMGUI-SUBBUILD\CMAKELISTS.TXT
 setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/imgui-subbuild -BC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/imgui-subbuild --check-stamp-file C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/imgui-subbuild/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/imgui-subbuild -BC:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/imgui-subbuild --check-stamp-file C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/imgui-subbuild/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone

@@ -1,3 +1,2 @@
-﻿  Building Custom Rule C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/engine/CMakeLists.txt
-  window.cpp
-  blitz_core.vcxproj -> C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\engine\Debug\blitz_core.lib
+﻿  file.cpp
+  blitz_core.vcxproj -> C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\engine\Debug\blitz_core.lib

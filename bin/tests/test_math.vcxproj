@@ -22,7 +22,7 @@
     </ProjectConfiguration>
   </ItemGroup>
   <PropertyGroup Label="Globals">
-    <ProjectGuid>{5D347815-B2B1-34D5-9482-2CFA02121E1B}</ProjectGuid>
+    <ProjectGuid>{4BEBE296-EEA3-32D8-9F96-7D85D9750A27}</ProjectGuid>
     <Keyword>Win32Proj</Keyword>
     <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
     <Platform>x64</Platform>
@@ -59,25 +59,25 @@
   <PropertyGroup Label="UserMacros" />
   <PropertyGroup>
     <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
-    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\tests\Debug\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\tests\Debug\</OutDir>
     <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">test_math.dir\Debug\</IntDir>
     <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">test_math</TargetName>
     <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.exe</TargetExt>
     <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
     <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
-    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\tests\Release\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\tests\Release\</OutDir>
     <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">test_math.dir\Release\</IntDir>
     <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">test_math</TargetName>
     <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.exe</TargetExt>
     <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
     <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
-    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\tests\MinSizeRel\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\tests\MinSizeRel\</OutDir>
     <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">test_math.dir\MinSizeRel\</IntDir>
     <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">test_math</TargetName>
     <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.exe</TargetExt>
     <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
     <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
-    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\tests\RelWithDebInfo\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\tests\RelWithDebInfo\</OutDir>
     <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">test_math.dir\RelWithDebInfo\</IntDir>
     <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">test_math</TargetName>
     <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.exe</TargetExt>
@@ -86,7 +86,7 @@
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\engine;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\tests;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
@@ -108,16 +108,16 @@
       <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
       <UseFullPaths>false</UseFullPaths>
       <WarningLevel>Level4</WarningLevel>
-      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NOMINMAX;WIN32_LEAN_AND_MEAN;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NOMINMAX;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
       <ObjectFileName>$(IntDir)</ObjectFileName>
       <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
     </ClCompile>
     <ResourceCompile>
-      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;NOMINMAX;WIN32_LEAN_AND_MEAN;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\engine;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;NOMINMAX;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\tests;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\engine;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\tests;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -132,9 +132,9 @@
       <GenerateDebugInformation>true</GenerateDebugInformation>
       <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
       <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
-      <ImportLibrary>C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/tests/Debug/test_math.lib</ImportLibrary>
+      <ImportLibrary>C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/tests/Debug/test_math.lib</ImportLibrary>
       <LinkErrorReporting></LinkErrorReporting>
-      <ProgramDataBaseFile>C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/tests/Debug/test_math.pdb</ProgramDataBaseFile>
+      <ProgramDataBaseFile>C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/tests/Debug/test_math.pdb</ProgramDataBaseFile>
       <RandomizedBaseAddress></RandomizedBaseAddress>
       <SubSystem>Console</SubSystem>
     </Link>
@@ -144,7 +144,7 @@
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\engine;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\tests;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>Default</BasicRuntimeChecks>
@@ -165,18 +165,18 @@
       <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
       <UseFullPaths>false</UseFullPaths>
       <WarningLevel>Level4</WarningLevel>
-      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NOMINMAX;WIN32_LEAN_AND_MEAN;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NOMINMAX;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
       <ObjectFileName>$(IntDir)</ObjectFileName>
       <DebugInformationFormat>
       </DebugInformationFormat>
       <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
     </ClCompile>
     <ResourceCompile>
-      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NOMINMAX;WIN32_LEAN_AND_MEAN;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\engine;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NOMINMAX;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\tests;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\engine;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\tests;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -191,9 +191,9 @@
       <GenerateDebugInformation>false</GenerateDebugInformation>
       <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
       <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
-      <ImportLibrary>C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/tests/Release/test_math.lib</ImportLibrary>
+      <ImportLibrary>C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/tests/Release/test_math.lib</ImportLibrary>
       <LinkErrorReporting></LinkErrorReporting>
-      <ProgramDataBaseFile>C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/tests/Release/test_math.pdb</ProgramDataBaseFile>
+      <ProgramDataBaseFile>C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/tests/Release/test_math.pdb</ProgramDataBaseFile>
       <RandomizedBaseAddress></RandomizedBaseAddress>
       <SubSystem>Console</SubSystem>
     </Link>
@@ -203,7 +203,7 @@
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\engine;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\tests;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>Default</BasicRuntimeChecks>
@@ -224,18 +224,18 @@
       <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
       <UseFullPaths>false</UseFullPaths>
       <WarningLevel>Level4</WarningLevel>
-      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NOMINMAX;WIN32_LEAN_AND_MEAN;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NOMINMAX;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
       <ObjectFileName>$(IntDir)</ObjectFileName>
       <DebugInformationFormat>
       </DebugInformationFormat>
       <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
     </ClCompile>
     <ResourceCompile>
-      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NOMINMAX;WIN32_LEAN_AND_MEAN;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\engine;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NOMINMAX;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\tests;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\engine;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\tests;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -250,9 +250,9 @@
       <GenerateDebugInformation>false</GenerateDebugInformation>
       <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
       <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
-      <ImportLibrary>C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/tests/MinSizeRel/test_math.lib</ImportLibrary>
+      <ImportLibrary>C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/tests/MinSizeRel/test_math.lib</ImportLibrary>
       <LinkErrorReporting></LinkErrorReporting>
-      <ProgramDataBaseFile>C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/tests/MinSizeRel/test_math.pdb</ProgramDataBaseFile>
+      <ProgramDataBaseFile>C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/tests/MinSizeRel/test_math.pdb</ProgramDataBaseFile>
       <RandomizedBaseAddress></RandomizedBaseAddress>
       <SubSystem>Console</SubSystem>
     </Link>
@@ -262,7 +262,7 @@
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\engine;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\tests;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>Default</BasicRuntimeChecks>
@@ -284,16 +284,16 @@
       <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
       <UseFullPaths>false</UseFullPaths>
       <WarningLevel>Level4</WarningLevel>
-      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NOMINMAX;WIN32_LEAN_AND_MEAN;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NOMINMAX;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
       <ObjectFileName>$(IntDir)</ObjectFileName>
       <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
     </ClCompile>
     <ResourceCompile>
-      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NOMINMAX;WIN32_LEAN_AND_MEAN;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\engine;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NOMINMAX;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\tests;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\engine;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\tests;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -308,9 +308,9 @@
       <GenerateDebugInformation>true</GenerateDebugInformation>
       <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
       <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
-      <ImportLibrary>C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/tests/RelWithDebInfo/test_math.lib</ImportLibrary>
+      <ImportLibrary>C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/tests/RelWithDebInfo/test_math.lib</ImportLibrary>
       <LinkErrorReporting></LinkErrorReporting>
-      <ProgramDataBaseFile>C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/tests/RelWithDebInfo/test_math.pdb</ProgramDataBaseFile>
+      <ProgramDataBaseFile>C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/tests/RelWithDebInfo/test_math.pdb</ProgramDataBaseFile>
       <RandomizedBaseAddress></RandomizedBaseAddress>
       <SubSystem>Console</SubSystem>
     </Link>
@@ -319,11 +319,11 @@
     </ProjectReference>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\tests\CMakeLists.txt">
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\tests\CMakeLists.txt">
       <UseUtf8Encoding>Always</UseUtf8Encoding>
-      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/tests/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/tests/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz -BC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin --check-stamp-file C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/tests/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Documents/GitHub/blitz-playground-renderer -BC:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin --check-stamp-file C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/tests/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -331,12 +331,12 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\tests\CMakeFiles\generate.stamp</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.5\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\FindPython\Support.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\FindPython3.cmake;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\CMakeFiles\cmake.verify_globs;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\cmake\BlitzTests.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\tests\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/tests/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/tests/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz -BC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin --check-stamp-file C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/tests/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Documents/GitHub/blitz-playground-renderer -BC:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin --check-stamp-file C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/tests/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -344,12 +344,12 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\tests\CMakeFiles\generate.stamp</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-4.5\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\FindPython\Support.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\FindPython3.cmake;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\CMakeFiles\cmake.verify_globs;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\cmake\BlitzTests.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\tests\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/tests/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/tests/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz -BC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin --check-stamp-file C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/tests/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Documents/GitHub/blitz-playground-renderer -BC:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin --check-stamp-file C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/tests/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -357,12 +357,12 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\tests\CMakeFiles\generate.stamp</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-4.5\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\FindPython\Support.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\FindPython3.cmake;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\CMakeFiles\cmake.verify_globs;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\cmake\BlitzTests.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\tests\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/tests/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/tests/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz -BC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin --check-stamp-file C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/tests/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Documents/GitHub/blitz-playground-renderer -BC:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin --check-stamp-file C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/tests/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -370,24 +370,24 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\tests\CMakeFiles\generate.stamp</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-4.5\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\FindPython\Support.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\FindPython3.cmake;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\CMakeFiles\cmake.verify_globs;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\cmake\BlitzTests.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\tests\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
     </CustomBuild>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\tests\test_math.cpp" />
+    <ClCompile Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\tests\test_math.cpp" />
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>
-    <ProjectReference Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\ZERO_CHECK.vcxproj">
-      <Project>{07F8160D-056A-387C-AD4F-918078003ADF}</Project>
+    <ProjectReference Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\ZERO_CHECK.vcxproj">
+      <Project>{869D5CC5-9145-3365-A1C2-F759FE08DF39}</Project>
       <Name>ZERO_CHECK</Name>
       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </ProjectReference>
-    <ProjectReference Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\engine\blitz_math.vcxproj">
-      <Project>{C6AB52CD-62E1-339C-B904-D65907698683}</Project>
+    <ProjectReference Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\engine\blitz_math.vcxproj">
+      <Project>{1DB5AC79-879A-3878-9AA6-A64F17A593C6}</Project>
       <Name>blitz_math</Name>
     </ProjectReference>
   </ItemGroup>

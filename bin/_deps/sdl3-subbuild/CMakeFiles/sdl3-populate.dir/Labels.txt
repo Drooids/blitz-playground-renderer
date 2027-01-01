@@ -1,14 +1,14 @@
 # Target labels
  sdl3-populate
 # Source files and their labels
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/CMakeFiles/sdl3-populate
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/CMakeFiles/c067aa85300916641e3478d26459de1c/sdl3-populate.rule
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/CMakeFiles/f4a162587e1e73c97bcece1141da6f5b/sdl3-populate-complete.rule
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/CMakeFiles/acfb1cf68c94caf161da15ff8d332b84/sdl3-populate-build.rule
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/CMakeFiles/acfb1cf68c94caf161da15ff8d332b84/sdl3-populate-configure.rule
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/CMakeFiles/acfb1cf68c94caf161da15ff8d332b84/sdl3-populate-download.rule
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/CMakeFiles/acfb1cf68c94caf161da15ff8d332b84/sdl3-populate-install.rule
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/CMakeFiles/acfb1cf68c94caf161da15ff8d332b84/sdl3-populate-mkdir.rule
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/CMakeFiles/acfb1cf68c94caf161da15ff8d332b84/sdl3-populate-patch.rule
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/CMakeFiles/acfb1cf68c94caf161da15ff8d332b84/sdl3-populate-test.rule
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/CMakeFiles/acfb1cf68c94caf161da15ff8d332b84/sdl3-populate-update.rule
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/CMakeFiles/sdl3-populate
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/CMakeFiles/c9880db7fb5c0f0070f5606e1d7410a9/sdl3-populate.rule
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/CMakeFiles/9e3c0a1fd037163090b9ab9f0f3e4281/sdl3-populate-complete.rule
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/CMakeFiles/dfec254a2b01d4c38dd2cc575c506f6a/sdl3-populate-build.rule
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/CMakeFiles/dfec254a2b01d4c38dd2cc575c506f6a/sdl3-populate-configure.rule
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/CMakeFiles/dfec254a2b01d4c38dd2cc575c506f6a/sdl3-populate-download.rule
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/CMakeFiles/dfec254a2b01d4c38dd2cc575c506f6a/sdl3-populate-install.rule
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/CMakeFiles/dfec254a2b01d4c38dd2cc575c506f6a/sdl3-populate-mkdir.rule
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/CMakeFiles/dfec254a2b01d4c38dd2cc575c506f6a/sdl3-populate-patch.rule
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/CMakeFiles/dfec254a2b01d4c38dd2cc575c506f6a/sdl3-populate-test.rule
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/CMakeFiles/dfec254a2b01d4c38dd2cc575c506f6a/sdl3-populate-update.rule

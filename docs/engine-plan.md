@@ -1,14 +1,16 @@
 # Engine Plan: C++ in C Style, Data-Driven Entities
 
-Working plan. First written December 15, 2026. **Updated December 29, 2026.**
+Working plan. First written December 15, 2026. **Updated December 31, 2026.**
 
-## What changed in this update
+## What changed in this update (December 31)
 
-* Added **stage 0** (clean the repo and get a one-command build) and **rewrote stage 1** as a small learning renderer.
-* Resolved the graphics API question: **OpenGL 4.5 core** for the early stages.
-* Added decisions for platform, libraries, math, build system and documentation.
-* Asset import (glTF, FBX, ...) and everything else we discussed moved to **Future features**.
-* Stages 2 to 9 are unchanged, apart from one note on stage 2.
+* Work is now split into two tracks, **learn** and **engine**, and every task is tagged **[L]** or **[E]**.
+* Every module must meet the [module standard](module-standard.md): a header contract, a docs page, decision records and **tests**.
+  Tests are part of "done" for every step (see the Tests column in stage 1).
+* Added [architecture.md](architecture.md), [testing.md](testing.md) and [decisions/](decisions/).
+* Stage 0 is done. Stage 1 steps 1 to 3 are done or in progress; steps 4 to 9 now have owners and required tests.
+
+*Earlier (December 29):* stage 0 and stage 1 written, OpenGL 4.5 core chosen, platform and library decisions added, asset import and the rest moved to Future features.
 
 ## Decisions so far
 
@@ -23,6 +25,20 @@ Working plan. First written December 15, 2026. **Updated December 29, 2026.**
 * **Build:** CMake with pinned downloads (FetchContent), no committed binaries, presets for Visual Studio and Ninja. Debug builds use sanitizers (ASan everywhere; UBSan needs Clang on Windows).
 * **2D playground:** the old 2D code is retired (kept on a `legacy-2d` branch). 2D experiments now use the 3D renderer with an orthographic camera looking down one axis, with objects kept at z = 0. The TypeScript engine stays as a quick math lab.
 * **Documentation (learning rule):** every module gets a page in `docs/modules/` and plain-language comments in the code, written for someone learning. Docs are updated in the same commit as the code.
+
+## How we work: two tracks
+
+* **Learn track `[L]`** - you write it by hand in `learn/` (skeleton and tests provided, or just a goal). Used for the
+  core graphics and maths ideas worth understanding from the inside.
+* **Engine track `[E]`** - written quickly, complete and tested, in `engine/`. Used for plumbing and tools. The engine may
+  pull ahead of `learn/`; that is fine as long as every module meets the [module standard](module-standard.md), so it can
+  be studied and changed later.
+* **Graduation:** a hand-written exercise that passes its tests moves into `engine/`.
+* **TEMP:** if the engine track needs something not yet written by hand, it is marked `TEMP: replace with own` in the code
+  and listed in the TEMP list at the end of this file.
+* **Re-tagging is allowed.** Change a tag whenever you want to learn something that was marked `[E]`, or skip something marked `[L]`.
+* **Tests are part of every task.** A task is not finished until its tests exist and `ctest` is green. A bug fix starts with a test
+  that fails. See [testing.md](testing.md) and [decisions D-0007 and D-0008](decisions/).
 
 ## Architecture
 
@@ -39,60 +55,67 @@ Working plan. First written December 15, 2026. **Updated December 29, 2026.**
 
 Each stage ends with something that runs. Do not start a stage until the previous one works.
 
-### Stage 0. Clean base (scaffold done, repo migration pending)
+### Stage 0. Clean base (**done**)
 
 * Tag the current repo `v0-learning`. Move the 2D book code to a `legacy-2d` branch.
 * New folder layout, dependencies downloaded by CMake, old committed binaries deleted **last**, after the new build works in both CMake and Visual Studio.
 * Fresh clone builds with one command (or opening the folder in Visual Studio), sanitizers available in Debug.
 
-**Done when:** a fresh clone builds, `sandbox` opens a window with a GUI panel, and the test executable builds (red until the math exists).
+**Done when:** a fresh clone builds, `sandbox` opens a window with a GUI panel, and the tests build. *Result: confirmed on Windows; the old code lives on a separate GitHub branch.*
 
 ### Stage 1. A learning renderer: window, shapes, shaders, cameras
 
-Keep it as simple as possible: this stage is for learning how graphics works, not for building features. Suggested order, each step small and runnable:
+Keep it as simple as possible: this stage is for learning how graphics works, not for building features. Each step is small and runnable,
+and **each step ends with its tests green**.
 
-1. **Math basics** - write `Vec3`/`Mat4` functions until the tests are green. *Done when: 18 / 18 tests pass.*
-2. **A triangle** - vertex buffer, VAO, one hardcoded shader, one draw call.
-3. **Shader loader** - load shader files from disk, show compile errors on screen instead of crashing.
-4. **Shapes** - hardcoded triangle, quad, cube, plane (index buffers, normals).
-5. **Cameras** - view and projection matrices; orbit camera, then fly camera; perspective and orthographic toggle.
-6. **Shaders** - `flat_color`, `vertex_color`, `normals`, and a simple `lit` (diffuse: brightness = max(0, dot(normal, light))).
-7. **GUI panel** - pick shader and shape; camera type, FOV, speed; wireframe toggle; shader error text.
-8. **Shader hot reload** - edit a shader file, save, see it change while running; a failed compile keeps the old shader.
-9. **Fixed timestep loop** - game logic advances in equal slices (e.g. 1/60 s); drawing runs as fast as it can.
+| # | Step | Track | Tests that must exist | Status |
+| --- | --- | --- | --- | --- |
+| 1 | Math basics (`Vec3`, `Mat4`, ...) | [L] | `test_math`, `test_math_properties` | done |
+| 2 | A triangle: vertex buffer, VAO, shader, draw call | [L] | `test_renderer_gl`: draw and read the pixels back | done |
+| 3 | Shader loader: files, errors on screen, keep-old-on-failure | [L] | `test_file`, `test_renderer_gl` (reload rules) | in progress |
+| 4 | Shapes: index buffers and the cube | [L] | unit: vertex/index counts, indices in range, normals have length 1; GL: draw probe | next |
+| 4b | Plane and sphere generators | [E] | same as 4 | |
+| 5 | Uniforms and transforms: send model/view/projection matrices to the shader | [L] | GL: a transformed shape lands on the expected pixels | |
+| 5b | Camera module: orbit, fly, orthographic ("2D playground" view) | [E] | unit: camera maths (positions, matrices, clamping); input mapping via manual checklist | module done and tested (`test_camera`); appears on screen after step 5 |
+| 6 | Shaders: `lit` (diffuse lighting maths) | [L] | GL: pixel probes on lit and unlit faces | |
+| 6b | Shaders: `flat_color`, `vertex_color`, `normals` | [E] | GL: one pixel probe each | |
+| 7 | GUI panel: shader and shape dropdowns, camera settings, wireframe, error text | [E] | manual checklist (no logic of its own); any list/selection logic is unit tested | |
+| 8 | Shader hot reload: notice changed files by itself | [E] | unit: file-change detection with temp files; GL: edit file, reload, new colour | |
+| 9 | Fixed timestep loop | [L] | unit: the accumulator gives the right number of steps for given frame times | |
 
-**Done when:** you can pick any shape and any shader in the GUI, move around with a fly camera, edit a shader in your editor and see it update live.
+**Done when:** you can pick any shape and any shader in the GUI, move around with a fly camera, edit a shader in your editor and see it
+update live, and `ctest` is green (unit and GL).
 
 **Not in stage 1:** model loading, textures, materials, the CPU mesh builder, entities, shadows. They are in Future features.
 
-### Stage 2. Entities and transforms
+### Stage 2. Entities and transforms *(proposed: [E] with the transform maths [L])*
 
 Handles and flat arrays. Spawn doors with plain C++ functions. No data files or registry yet.
 *Note:* before starting, analyze **asset import** (glTF first: meshes, textures, how materials are encoded) and decide whether a first importer belongs in this stage. Meanwhile it is parked in Future features.
 
-### Stage 3. Collision
+### Stage 3. Collision *(proposed: collision maths [L], plumbing and debug draw [E])*
 
 Sphere, capsule, and AABB against a static triangle mesh. Raycast, sweep, and overlap behind one small interface. Swept test for projectiles. Then the character controller (collide and slide). Needs debug-drawn colliders and a spatial structure for the triangle mesh (see Future features).
 
-### Stage 4. Behaviors in C++
+### Stage 4. Behaviors in C++ *(proposed: [E])*
 
 Openable, Lockable, Breakable as plain structs with update functions and events. Build the rock-breaks-glass case.
 
-### Stage 5. Hot reload
+### Stage 5. Hot reload *(proposed: [E])*
 
 Move behaviors into a DLL and reload while the game runs. (Design note: this works best if there are no global singletons and all state lives in memory owned by the host program. The new layout avoids singletons for this reason.)
 
-### Stage 6. Data files and registry
+### Stage 6. Data files and registry *(proposed: [E])*
 
 Parser, registry, spawn\_from\_data. Built only after the pain of hand-written spawn functions is real.
 
-### Stage 7. Prefabs and event wiring in data
+### Stage 7. Prefabs and event wiring in data *(proposed: [E])*
 
-### Stage 8. Procedural modelers
+### Stage 8. Procedural modelers *(proposed: geometry ideas [L], tooling [E])*
 
 Door first, since it exercises mesh, collider, and a data block together. Then wall, house, building. Needs the CPU-side mesh builder from Future features.
 
-### Stage 9. Lua, if still wanted
+### Stage 9. Lua, if still wanted *(proposed: [E])*
 
 Add Script as one more registry entry.
 
@@ -104,6 +127,8 @@ Add Script as one more registry entry.
 * Keep collision queries behind an interface so Jolt can be swapped in later.
 * Compile debug builds with ASan/UBSan.
 * Every module gets a docs page and plain-language code comments (see Decisions).
+* Every module meets the [module standard](module-standard.md), including **tests for each public function** (normal, edge and failure case). A bug fix starts with a failing test.
+* Dependencies point downward only ([architecture.md](architecture.md)); `ctest` checks it.
 * Analyze first, then change slowly: no stage starts without its scope written down here.
 
 ## Future features (parked, not scheduled)
@@ -123,7 +148,9 @@ Add Script as one more registry entry.
 **Tooling and quality**
 * Debug draw (lines, boxes, colliders) - needed for stage 3.
 * Profiler (Tracy), asserts, richer logging.
-* Unit tests for math and collision, CI on GitHub Actions (Windows and Linux).
+* CI on GitHub Actions running `ctest` on Windows and Linux (the tests already run headless).
+* Golden-image comparison for rendering tests, once scenes are too complex for pixel probes.
+* Unit tests for collision as soon as stage 3 starts (written first).
 * Frame and scratch allocators alongside the arenas.
 
 **Gameplay systems**
@@ -153,5 +180,10 @@ Treat it as an event. On impact, compare speed or impulse against a threshold, r
 * Math library: keep our own or adopt GLM (revisit after stage 3).
 * Whether a first asset importer belongs in stage 2 (needs the asset-import analysis).
 * Name of the project ("blitz" is a working name).
+* Final owner tags ([L]/[E]) for stages 2 to 9; confirm before each stage starts.
 
 *Resolved on December 29, 2026:* graphics API (OpenGL 4.5 core for now), SDL3, Windows first.
+
+## TEMP list (shortcuts that must be replaced)
+
+Nothing here yet. Format: `<where>` - what the shortcut is - what replaces it - which step.

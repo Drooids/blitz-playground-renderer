@@ -1,5 +1,5 @@
-add_executable(sandbox main.cpp)
-target_link_libraries(sandbox PRIVATE blitz_core blitz_gui blitz_math)
+add_executable(sandbox main.cpp camera_controls.cpp)
+target_link_libraries(sandbox PRIVATE blitz_core blitz_gui blitz_math blitz_renderer blitz_camera)
 blitz_set_warnings(sandbox)
 
 # While developing, shaders are read straight from the source folder, so you can

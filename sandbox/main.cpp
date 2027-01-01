@@ -1,13 +1,16 @@
-// sandbox/main.cpp - the app we run while learning. Stage 0 version:
-// it opens a window, clears it to a colour, and shows a small GUI panel.
+// sandbox/main.cpp - the app we run while learning. Stage 1, step 3: shaders from files.
 //
-// Everything you add in stage 1 (shapes, shaders, cameras) hooks into this loop.
-// Search for "STAGE 1" to see where.
+// It opens a window, loads a shader from the shaders/ folder, builds a one-triangle mesh and
+// draws it every frame, with a GUI panel on top. Search for "TODO(step3" to find YOUR part here
+// (the others are in engine/core/file.cpp and engine/renderer/shader.cpp).
+// Search for "STAGE 1" for later steps.
 #include <glad/gl.h>
 
 #include "core/log.h"
 #include "core/window.h"
 #include "gui/gui.h"
+#include "renderer/mesh.h"
+#include "renderer/shader.h"
 
 int main(int, char**) {
     Window window;
@@ -18,11 +21,30 @@ int main(int, char**) {
              reinterpret_cast<const char*>(glGetString(GL_RENDERER)));
     LOG_INFO("Shader folder: %s", BLITZ_SHADER_DIR);
 
+    // ---- Build the things we draw (once, before the loop) ----------------------------
+    // BLITZ_SHADER_DIR is set in sandbox/CMakeLists.txt. Two string literals written next to
+    // each other are joined by the compiler, so this builds ".../shaders/flat_color.vert.glsl".
+    Shader shader;
+    if (!shader_load(&shader, BLITZ_SHADER_DIR "/flat_color.vert.glsl",
+                     BLITZ_SHADER_DIR "/flat_color.frag.glsl")) {
+        LOG_ERROR("The shader did not load. The panel will show why; fix the file and press Reload.");
+    }
+
+    // Three vertices (x, y, z) in clip space, counter-clockwise: bottom-left, bottom-right, top.
+    float triangle_positions[9] = {
+        -0.5f, -0.5f, 0.0f,
+         0.5f, -0.5f, 0.0f,
+         0.0f,  0.5f, 0.0f,
+    };
+    Mesh triangle;
+    if (!mesh_create(&triangle, triangle_positions, 3)) return 1;
+
     float clear_color[3] = {0.10f, 0.12f, 0.16f};
+    bool wireframe = false;
     bool show_imgui_demo = false;
     Uint64 last_ticks = SDL_GetPerformanceCounter();
 
-    // ---- The main loop: one pass = one frame ----------------------------------
+    // ---- The main loop: one pass = one frame ----------------------------------------
     while (!window.should_close) {
         // 1) INPUT: ask SDL what happened (key pressed, mouse moved, window closed...).
         SDL_Event e;
@@ -42,7 +64,16 @@ int main(int, char**) {
         glViewport(0, 0, window.width, window.height);
         glClearColor(clear_color[0], clear_color[1], clear_color[2], 1.0f);
         glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
-        // STAGE 1: draw the selected shape with the selected shader and camera here.
+
+        // shader.program is 0 only if no shader has EVER loaded. After a failed reload it still
+        // holds the old, working program, so the triangle keeps drawing while you fix a typo.
+        if (shader.program != 0) {
+            glPolygonMode(GL_FRONT_AND_BACK, wireframe ? GL_LINE : GL_FILL);
+            glUseProgram(shader.program);   // "from now on, draw with this shader program"
+            mesh_draw(&triangle);           // and draw this mesh
+            glPolygonMode(GL_FRONT_AND_BACK, GL_FILL);
+        }
+        // STAGE 1 (step 5+): draw the selected shape with the selected shader and camera here.
 
         // 4) DRAW the GUI on top.
         gui_begin_frame();
@@ -50,8 +81,32 @@ int main(int, char**) {
         ImGui::Text("Frame time: %.2f ms  (%.0f FPS)", dt * 1000.0f, dt > 0.0f ? 1.0f / dt : 0.0f);
         ImGui::Text("Framebuffer: %d x %d", window.width, window.height);
         ImGui::ColorEdit3("Clear colour", clear_color);
+        ImGui::Checkbox("Wireframe", &wireframe);
+
+        ImGui::Separator();
+        ImGui::Text("Shader: %s", shader.program != 0 ? "loaded" : "NOT loaded");
+
+        // TODO(step3-C): show the shader state in the panel. Two parts:
+        //   1. A button:  if (ImGui::Button("Reload shaders")) { shader_reload(&shader); }
+        //   2. The error text, only when there is one (shader.error[0] != '\0'):
+        //        ImGui::TextColored(ImVec4(1.0f, 0.4f, 0.4f, 1.0f), "%s", ...)  for a red title, and
+        //        ImGui::TextWrapped("%s", shader.error)  for the message itself.
+        //      (Always pass the message through "%s". A message may contain a '%' character, and
+        //       passing it as the format string would be a bug.)
+        //   Optional: also show shader.vertex_path / shader.fragment_path so you know which files are used.
+
+        if (ImGui::Button("Reload shaders")) {
+            shader_reload(&shader);
+        }
+
+        if (shader.error[0] != '\0') {
+            ImGui::TextColored(ImVec4(1.0f, 0.4f, 0.4f, 1.0f), "Shader error:");
+            ImGui::TextWrapped("%s, %s, %s", shader.error, shader.vertex_path, shader.fragment_path);
+        }
+
+        ImGui::Separator();
         ImGui::Checkbox("Show ImGui demo window", &show_imgui_demo);
-        // STAGE 1: shader dropdown, shape dropdown, camera settings, reload button.
+        // STAGE 1: shader dropdown, shape dropdown, camera settings.
         ImGui::End();
         if (show_imgui_demo) ImGui::ShowDemoWindow(&show_imgui_demo);
         gui_end_frame();
@@ -60,6 +115,10 @@ int main(int, char**) {
         window_swap(&window);
     }
 
+    // ---- Clean up. OpenGL objects must be freed while the context still exists, so
+    // they go BEFORE window_destroy.
+    mesh_destroy(&triangle);
+    shader_destroy(&shader);
     gui_shutdown();
     window_destroy(&window);
     return 0;

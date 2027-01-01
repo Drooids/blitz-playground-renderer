@@ -1,19 +1,18 @@
 # math: vectors and matrices
 
-Files: `engine/math/math.h`, `math.cpp`, tests in `tests/test_math.cpp` - Status: **stubs: you write this**.
+Files: `engine/math/math.h`, `math.cpp`, tests in `tests/test_math.cpp` - Status: **working**.
 
-## Why we write it ourselves
+## Why we wrote it ourselves
 
 Graphics is mostly the same few pieces of math applied millions of times. Writing them yourself is the
 fastest way to really understand them. To make sure you did not make a silent mistake, the tests compare
 every function against **GLM**, a well-known library. GLM is used *only* in the tests, never in the engine.
 
-## How to work
+## How it was built (the exercise)
 
-1. Run the tests (`ctest`). All 18 are red.
+1. Run the tests (`ctest`). At the start all 18 `test_math` checks were red.
 2. Pick the next function, read its comment in `math.h`, write it in `math.cpp`.
-3. Run the tests again. When a test turns green, you got it. When it stays red, the test prints which
-   function, so you know where to look.
+3. Run the tests again. A green test means the function matched GLM; a red one names the function.
 
 Suggested order: Vec3 functions -> identity and multiply -> translate and scale -> rotations ->
 `look_at` -> `perspective` and `ortho`.
@@ -59,3 +58,49 @@ Right-handed coordinates (x right, y up, z towards you), angles in radians, colu
 
 `playground-generic/ts` already has vectors and matrices. Use it to experiment quickly, then port the
 idea here. If a result looks different in C++, the cause is almost always row-major vs column-major.
+
+## Purpose
+
+Vectors and 4x4 matrices for 3D graphics, written by hand to learn them. Pure maths: no OpenGL, no SDL, nothing from
+other engine modules, so it can be tested anywhere.
+
+## API
+
+| Function | What it does |
+| --- | --- |
+| `vec3_add`, `vec3_sub`, `vec3_scale` | Component-wise arithmetic |
+| `vec3_dot`, `vec3_cross` | Dot product (alignment), cross product (perpendicular vector) |
+| `vec3_length`, `vec3_normalize` | Length; same direction with length 1 (zero vector stays zero) |
+| `mat4_identity`, `mat4_mul`, `mat4_mul_vec4` | Do-nothing matrix; combine matrices (`a * b`: b first); transform a point or direction |
+| `mat4_translate`, `mat4_scale`, `mat4_rotate_x/y/z` | Model transforms |
+| `mat4_look_at` | The camera (view matrix) |
+| `mat4_perspective`, `mat4_ortho` | Projections |
+
+## Design decisions
+
+[D-0003](../decisions/0003-own-math-checked-twice.md) own maths checked against GLM and against known facts,
+[D-0006](../decisions/0006-normalize-zero-vector.md) normalising the zero vector.
+
+## Known limits
+
+- `float` only. No quaternions, matrix inverse or transpose, `Vec2`, or SIMD yet.
+- `mat4_look_at`: `up` must not be parallel to the view direction (the result is not defined).
+- `mat4_perspective` / `mat4_ortho`: `z_near` and `z_far` must differ, and `aspect`/`fov` must be positive.
+- No input is validated. Garbage in, garbage out (documented per function in `math.h`).
+
+## Changing this module
+
+- The conventions (column-major, right-handed, `M * v`, clip depth -1..+1) are assumed by OpenGL and by every shader.
+  Changing one changes the whole picture. They are listed at the top of `math.h`.
+- When matrices reach the GPU (stage 1, step 5) they are uploaded as-is with `glUniformMatrix4fv(..., GL_FALSE, ...)`,
+  because our layout already matches what OpenGL expects.
+- If `test_math` fails but `test_math_properties` passes (or the reverse), the bug may be in the test setup: look at the
+  difference in what each one asserts before changing the function.
+
+## Tests
+
+- `test_math` (unit): every function equals GLM's result on sample inputs (GLM is linked into tests only).
+- `test_math_properties` (unit): known facts that need no reference library: rotations keep lengths, `x` cross `y` is `z`,
+  the camera sends the eye to the origin, the near plane maps to -1 and the far plane to +1, an off-centre ortho box maps
+  its corners to the +-1 cube, `mat4_mul` applies its right operand first, the zero vector stays zero.
+- Not covered: `look_at` with a degenerate `up`; huge or tiny numbers.

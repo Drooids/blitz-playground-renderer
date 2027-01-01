@@ -13,6 +13,7 @@ if(WIN32)
 endif()
 if(MSVC)
   add_compile_options(/utf-8)           # read source files as UTF-8
+  add_compile_definitions(_CRT_SECURE_NO_WARNINGS)   # allow plain fopen (MSVC calls it "unsafe")
 endif()
 
 # ---- Sanitizers --------------------------------------------------------------

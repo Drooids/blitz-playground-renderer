@@ -1,6 +1,6 @@
 # core: the window and the frame loop
 
-Files: `engine/core/window.h`, `window.cpp`, `log.h` - Status: **working**.
+Files: `engine/core/window.h`, `window.cpp`, `log.h`, `file.h`, `file.cpp` - Status: **working** (`file` arrived in stage 1, step 3).
 
 ## What it does
 
@@ -53,3 +53,52 @@ at the console first.
 
 Replace the "measure last frame time" step with a **fixed timestep**: the game logic always advances
 in equal slices (e.g. 1/60 s), however fast or slow drawing is. See `docs/engine-plan.md`.
+
+## file: reading a text file
+
+`file_read_text(path)` reads a whole file and returns it as one string; `file_free_text` gives the memory back.
+We use it for shader source code. Three ideas worth knowing:
+
+- **Ownership.** The function allocates (`malloc`), the caller must free. In C there is no automatic cleanup,
+  so every function that returns memory must say who frees it.
+- **Binary mode (`"rb"`).** Text mode on Windows rewrites line endings while reading. Reading in binary gives exactly
+  the bytes in the file, on every platform.
+- **The extra byte.** We allocate one byte more than the file size to hold the `'\0'` that ends a C string.
+
+## Purpose
+
+Everything the other modules need from the outside world: a window with an OpenGL context, reading files, and printing
+messages. It knows nothing about shaders, meshes or maths. It does NOT draw anything.
+
+## API
+
+| Function / type | What it does |
+| --- | --- |
+| `Window`, `window_create`, `window_destroy` | Opens the window and an OpenGL 4.5 core context (debug output in Debug builds); returns `false` and logs on failure |
+| `window_handle_event`, `window_update_size`, `window_swap` | Quit handling, the drawable size in pixels, showing the finished frame |
+| `file_read_text`, `file_free_text` | Whole file into a NUL-terminated buffer (caller frees); `nullptr` on failure |
+| `LOG_INFO`, `LOG_ERROR` | printf-style messages to stdout / stderr |
+
+## Design decisions
+
+[D-0001](../decisions/0001-sdl3-over-glfw.md) SDL3, [D-0002](../decisions/0002-glad-over-glew.md) glad,
+[D-0005](../decisions/0005-opengl-45-windows-first.md) OpenGL 4.5 core. `Window` is a plain struct so all state is visible and nothing is hidden in a class.
+
+## Known limits
+
+- One window only; no fullscreen or monitor selection yet.
+- `LOG_*` has no levels, timestamps or file output.
+- `file_read_text` loads the whole file at once and refuses files over 1 GiB (it returns `nullptr`). A directory path also returns `nullptr`: on Linux `fopen` succeeds on a directory and `ftell` reports an absurd size, which the size limit catches. Fine for shaders.
+- The OpenGL context is requested as 4.5 core and creation fails on older drivers (the error is logged).
+
+## Changing this module
+
+- The context settings in `window.cpp` are **repeated** in `tests/gl_test.h`. Change one, change the other.
+- `LOG_*` and `file_*` are used by `renderer`; `Window` is used by `gui` and the sandbox. Run the whole test suite.
+- If the window opens but the screen is black, check the console first: debug builds print OpenGL errors.
+
+## Tests
+
+- `test_file` (unit): normal file, CRLF preserved, empty file, missing file, freeing `nullptr`, a directory path.
+- `gl_test.h` repeats the context setup, so every GL test also proves the settings are valid.
+- `window.cpp` itself: [manual checklist](../testing.md#manual-checklist-what-cannot-be-automated-yet) (no automated test yet).

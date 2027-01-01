@@ -1,13 +1,13 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\CMakeFiles\1cc25a9f0effe22891497f3d3c8e3f6f\RUN_TESTS_force.rule">
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\CMakeFiles\326be445c2052589d4b3d61a24a7bd1d\RUN_TESTS_force.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
   </ItemGroup>
   <ItemGroup>
     <Filter Include="CMake Rules">
-      <UniqueIdentifier>{EF47E805-F5E7-337A-807C-FDAC1132EF36}</UniqueIdentifier>
+      <UniqueIdentifier>{0FAE10C2-7F2E-3056-A996-BE041190CF8D}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
 </Project>

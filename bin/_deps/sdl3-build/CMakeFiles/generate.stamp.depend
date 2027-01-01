@@ -30,25 +30,25 @@ C:/Program Files/CMake/share/cmake-4.5/Modules/Internal/CheckLinkerFlag.cmake
 C:/Program Files/CMake/share/cmake-4.5/Modules/Internal/CheckSourceCompiles.cmake
 C:/Program Files/CMake/share/cmake-4.5/Modules/Internal/CheckSourceRuns.cmake
 C:/Program Files/CMake/share/cmake-4.5/Modules/WriteBasicConfigVersionFile.cmake
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/CMakeFiles/cmake.verify_globs
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-build/CMakeFiles/SDL_build_config.h.intermediate
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-build/CMakeFiles/git-data/grabRef.cmake
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-src/.git/HEAD
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-src/CMakeLists.txt
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-src/cmake/3rdparty.cmake
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-src/cmake/FindLibUSB.cmake
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-src/cmake/GetGitRevisionDescription.cmake
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-src/cmake/GetGitRevisionDescription.cmake.in
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-src/cmake/PreseedEmscriptenCache.cmake
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-src/cmake/PreseedMSVCCache.cmake
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-src/cmake/PreseedNokiaNGageCache.cmake
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-src/cmake/SDL3Config.cmake.in
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-src/cmake/macros.cmake
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-src/cmake/sdlchecks.cmake
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-src/cmake/sdlcommands.cmake
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-src/cmake/sdlcompilers.cmake
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-src/cmake/sdlcpu.cmake
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-src/cmake/sdlmanpages.cmake
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-src/cmake/sdlplatform.cmake
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-src/include/build_config/SDL_build_config.h.cmake
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-src/include/build_config/SDL_revision.h.cmake
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/CMakeFiles/cmake.verify_globs
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-build/CMakeFiles/SDL_build_config.h.intermediate
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-build/CMakeFiles/git-data/grabRef.cmake
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-src/.git/HEAD
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-src/CMakeLists.txt
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-src/cmake/3rdparty.cmake
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-src/cmake/FindLibUSB.cmake
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-src/cmake/GetGitRevisionDescription.cmake
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-src/cmake/GetGitRevisionDescription.cmake.in
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-src/cmake/PreseedEmscriptenCache.cmake
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-src/cmake/PreseedMSVCCache.cmake
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-src/cmake/PreseedNokiaNGageCache.cmake
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-src/cmake/SDL3Config.cmake.in
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-src/cmake/macros.cmake
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-src/cmake/sdlchecks.cmake
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-src/cmake/sdlcommands.cmake
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-src/cmake/sdlcompilers.cmake
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-src/cmake/sdlcpu.cmake
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-src/cmake/sdlmanpages.cmake
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-src/cmake/sdlplatform.cmake
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-src/include/build_config/SDL_build_config.h.cmake
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-src/include/build_config/SDL_revision.h.cmake

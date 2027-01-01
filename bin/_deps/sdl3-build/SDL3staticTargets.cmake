@@ -62,28 +62,28 @@ set_target_properties(SDL3::SDL3-static PROPERTIES
 set_property(TARGET SDL3::SDL3-static APPEND PROPERTY IMPORTED_CONFIGURATIONS DEBUG)
 set_target_properties(SDL3::SDL3-static PROPERTIES
   IMPORTED_LINK_INTERFACE_LANGUAGES_DEBUG "C;CXX"
-  IMPORTED_LOCATION_DEBUG "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-build/Debug/SDL3-static.lib"
+  IMPORTED_LOCATION_DEBUG "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-build/Debug/SDL3-static.lib"
   )
 
 # Import target "SDL3::SDL3-static" for configuration "Release"
 set_property(TARGET SDL3::SDL3-static APPEND PROPERTY IMPORTED_CONFIGURATIONS RELEASE)
 set_target_properties(SDL3::SDL3-static PROPERTIES
   IMPORTED_LINK_INTERFACE_LANGUAGES_RELEASE "C;CXX"
-  IMPORTED_LOCATION_RELEASE "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-build/Release/SDL3-static.lib"
+  IMPORTED_LOCATION_RELEASE "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-build/Release/SDL3-static.lib"
   )
 
 # Import target "SDL3::SDL3-static" for configuration "MinSizeRel"
 set_property(TARGET SDL3::SDL3-static APPEND PROPERTY IMPORTED_CONFIGURATIONS MINSIZEREL)
 set_target_properties(SDL3::SDL3-static PROPERTIES
   IMPORTED_LINK_INTERFACE_LANGUAGES_MINSIZEREL "C;CXX"
-  IMPORTED_LOCATION_MINSIZEREL "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-build/MinSizeRel/SDL3-static.lib"
+  IMPORTED_LOCATION_MINSIZEREL "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-build/MinSizeRel/SDL3-static.lib"
   )
 
 # Import target "SDL3::SDL3-static" for configuration "RelWithDebInfo"
 set_property(TARGET SDL3::SDL3-static APPEND PROPERTY IMPORTED_CONFIGURATIONS RELWITHDEBINFO)
 set_target_properties(SDL3::SDL3-static PROPERTIES
   IMPORTED_LINK_INTERFACE_LANGUAGES_RELWITHDEBINFO "C;CXX"
-  IMPORTED_LOCATION_RELWITHDEBINFO "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-build/RelWithDebInfo/SDL3-static.lib"
+  IMPORTED_LOCATION_RELWITHDEBINFO "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-build/RelWithDebInfo/SDL3-static.lib"
   )
 
 # Make sure the targets which have been exported in some other

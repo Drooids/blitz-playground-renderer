@@ -13,7 +13,7 @@
     </ProjectConfiguration>
   </ItemGroup>
   <PropertyGroup Label="Globals">
-    <ProjectGuid>{DEA0606D-A80D-3173-9ADA-7E99F8F70B5E}</ProjectGuid>
+    <ProjectGuid>{447DD2D9-275A-38F0-B099-63491284158A}</ProjectGuid>
     <Keyword>Win32Proj</Keyword>
     <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
     <Platform>x64</Platform>
@@ -49,11 +49,11 @@
     </Midl>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-subbuild\CMakeLists.txt">
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-subbuild\CMakeLists.txt">
       <UseUtf8Encoding>Always</UseUtf8Encoding>
-      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/glm-subbuild/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/glm-subbuild/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/glm-subbuild -BC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/glm-subbuild --check-stamp-file C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/glm-subbuild/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/glm-subbuild -BC:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/glm-subbuild --check-stamp-file C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/glm-subbuild/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -61,8 +61,8 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeDetermineSystem.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeSystem.cmake.in;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\PatchInfo.txt.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\RepositoryInfo.txt.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\UpdateInfo.txt.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\cfgcmd.txt.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\gitclone.cmake.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\gitupdate.cmake.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\mkdirs.cmake.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\shared_internal_commands.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\WindowsPaths.cmake;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-subbuild\CMakeFiles\4.5.2\CMakeSystem.cmake;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-subbuild\glm-populate-prefix\tmp\glm-populate-mkdirs.cmake;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-subbuild\CMakeFiles\generate.stamp</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\PatchInfo.txt.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\RepositoryInfo.txt.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\UpdateInfo.txt.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\cfgcmd.txt.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\gitclone.cmake.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\gitupdate.cmake.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\mkdirs.cmake.in;C:\Program Files\CMake\share\cmake-4.5\Modules\ExternalProject\shared_internal_commands.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.5\Modules\Platform\WindowsPaths.cmake;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-subbuild\CMakeFiles\4.5.2\CMakeSystem.cmake;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-subbuild\glm-populate-prefix\tmp\glm-populate-mkdirs.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-subbuild\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
     </CustomBuild>
   </ItemGroup>
@@ -70,14 +70,14 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>
-    <ProjectReference Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-subbuild\ZERO_CHECK.vcxproj">
-      <Project>{62ECF7BE-849C-3545-9CD0-B3105FD5B725}</Project>
+    <ProjectReference Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-subbuild\ZERO_CHECK.vcxproj">
+      <Project>{ABF962C3-9C46-3643-B4D0-DF553DCE1A8D}</Project>
       <Name>ZERO_CHECK</Name>
       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </ProjectReference>
-    <ProjectReference Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-subbuild\glm-populate.vcxproj">
-      <Project>{69E75D33-7F15-304E-920A-90DDE96670DA}</Project>
+    <ProjectReference Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-subbuild\glm-populate.vcxproj">
+      <Project>{8E6FA367-AC36-38CD-A7BA-85D3D2499B30}</Project>
       <Name>glm-populate</Name>
       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>

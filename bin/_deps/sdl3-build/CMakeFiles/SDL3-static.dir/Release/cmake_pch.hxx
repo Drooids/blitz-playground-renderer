@@ -2,5 +2,5 @@
 
 #pragma system_header
 #ifdef __cplusplus
-#include "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-src/src/SDL_internal.h"
+#include "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-src/src/SDL_internal.h"
 #endif // __cplusplus

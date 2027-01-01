@@ -1,4 +1,4 @@
-# Install script for directory: C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz
+# Install script for directory: C:/Users/Guest/Documents/GitHub/blitz-playground-renderer
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -34,38 +34,38 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-build/cmake_install.cmake")
+  include("C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-build/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/glm-build/cmake_install.cmake")
+  include("C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/glm-build/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/third_party/cmake_install.cmake")
+  include("C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/third_party/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/engine/cmake_install.cmake")
+  include("C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/engine/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/sandbox/cmake_install.cmake")
+  include("C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/sandbox/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/tests/cmake_install.cmake")
+  include("C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/tests/cmake_install.cmake")
 endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/install_local_manifest.txt"
+  file(WRITE "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()
 if(CMAKE_INSTALL_COMPONENT)
@@ -81,6 +81,6 @@ else()
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/${CMAKE_INSTALL_MANIFEST}"
+  file(WRITE "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

@@ -2,7 +2,7 @@
 # Headers are included like this:  #include "core/window.h"  (path starts at engine/)
 
 # ---- core: window, OpenGL context, logging ----------------------------------
-add_library(blitz_core STATIC core/window.cpp)
+add_library(blitz_core STATIC core/window.cpp core/file.cpp)
 target_include_directories(blitz_core PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
 target_link_libraries(blitz_core PUBLIC SDL3::SDL3 glad)
 blitz_set_warnings(blitz_core)
@@ -12,10 +12,17 @@ add_library(blitz_math STATIC math/math.cpp)
 target_include_directories(blitz_math PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
 blitz_set_warnings(blitz_math)
 
+# ---- camera: orbit / fly camera, view and projection matrices (pure maths, no SDL or OpenGL)
+add_library(blitz_camera STATIC camera/camera.cpp)
+target_link_libraries(blitz_camera PUBLIC blitz_math)
+blitz_set_warnings(blitz_camera)
+
 # ---- gui: thin wrapper around Dear ImGui -------------------------------------
 add_library(blitz_gui STATIC gui/gui.cpp)
 target_link_libraries(blitz_gui PUBLIC blitz_core imgui)
 blitz_set_warnings(blitz_gui)
 
-# ---- renderer: planned for stage 1, no code yet (see docs/modules/renderer.md)
-# When the first .cpp file arrives, add a blitz_renderer library here.
+# ---- renderer: meshes and shaders (stage 1, see docs/modules/renderer.md) -----
+add_library(blitz_renderer STATIC renderer/shader.cpp renderer/mesh.cpp)
+target_link_libraries(blitz_renderer PUBLIC blitz_core)   # blitz_core brings glad along
+blitz_set_warnings(blitz_renderer)

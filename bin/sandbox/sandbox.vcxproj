@@ -22,7 +22,7 @@
     </ProjectConfiguration>
   </ItemGroup>
   <PropertyGroup Label="Globals">
-    <ProjectGuid>{DCA844BD-E534-3FB2-966F-52831ACCA9BD}</ProjectGuid>
+    <ProjectGuid>{ED770A91-EC95-386A-8E65-6AEBA62731E6}</ProjectGuid>
     <Keyword>Win32Proj</Keyword>
     <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
     <Platform>x64</Platform>
@@ -59,25 +59,25 @@
   <PropertyGroup Label="UserMacros" />
   <PropertyGroup>
     <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
-    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\sandbox\Debug\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\sandbox\Debug\</OutDir>
     <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">sandbox.dir\Debug\</IntDir>
     <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">sandbox</TargetName>
     <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.exe</TargetExt>
     <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
     <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
-    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\sandbox\Release\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\sandbox\Release\</OutDir>
     <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">sandbox.dir\Release\</IntDir>
     <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">sandbox</TargetName>
     <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.exe</TargetExt>
     <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
     <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
-    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\sandbox\MinSizeRel\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\sandbox\MinSizeRel\</OutDir>
     <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">sandbox.dir\MinSizeRel\</IntDir>
     <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">sandbox</TargetName>
     <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.exe</TargetExt>
     <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
     <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
-    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\sandbox\RelWithDebInfo\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\sandbox\RelWithDebInfo\</OutDir>
     <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">sandbox.dir\RelWithDebInfo\</IntDir>
     <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">sandbox</TargetName>
     <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.exe</TargetExt>
@@ -86,8 +86,8 @@
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\engine;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-build\include-revision;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
-      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/third_party/glad/include" /external:I "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/imgui-src" /external:I "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/imgui-src/backends" /utf-8</AdditionalOptions>
+      <AdditionalIncludeDirectories>C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-build\include-revision;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/third_party/glad/include" /external:I "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/imgui-src" /external:I "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/imgui-src/backends" /utf-8</AdditionalOptions>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
       <BufferSecurityCheck></BufferSecurityCheck>
@@ -109,16 +109,16 @@
       <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
       <UseFullPaths>false</UseFullPaths>
       <WarningLevel>Level4</WarningLevel>
-      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;BLITZ_SHADER_DIR="C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/shaders";NOMINMAX;WIN32_LEAN_AND_MEAN;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;BLITZ_SHADER_DIR="C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/shaders";NOMINMAX;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
       <ObjectFileName>$(IntDir)</ObjectFileName>
       <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
     </ClCompile>
     <ResourceCompile>
-      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;BLITZ_SHADER_DIR=\"C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/shaders\";NOMINMAX;WIN32_LEAN_AND_MEAN;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\engine;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-build\include-revision;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-src\include;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\third_party\glad\include;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\imgui-src;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\imgui-src\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;BLITZ_SHADER_DIR=\"C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/shaders\";NOMINMAX;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-build\include-revision;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-src\include;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\third_party\glad\include;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\imgui-src;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\imgui-src\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\engine;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-build\include-revision;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-src\include;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\third_party\glad\include;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\imgui-src;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\imgui-src\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-build\include-revision;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-src\include;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\third_party\glad\include;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\imgui-src;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\imgui-src\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -126,16 +126,16 @@
       <ProxyFileName>%(Filename)_p.c</ProxyFileName>
     </Midl>
     <Link>
-      <AdditionalDependencies>..\engine\Debug\blitz_core.lib;..\engine\Debug\blitz_gui.lib;..\engine\Debug\blitz_math.lib;..\engine\Debug\blitz_core.lib;..\third_party\Debug\glad.lib;..\Debug\imgui.lib;..\_deps\sdl3-build\Debug\SDL3-static.lib;kernel32.lib;user32.lib;gdi32.lib;winmm.lib;imm32.lib;ole32.lib;oleaut32.lib;version.lib;uuid.lib;advapi32.lib;setupapi.lib;shell32.lib;dinput8.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalDependencies>..\engine\Debug\blitz_core.lib;..\engine\Debug\blitz_gui.lib;..\engine\Debug\blitz_math.lib;..\engine\Debug\blitz_renderer.lib;..\engine\Debug\blitz_camera.lib;..\Debug\imgui.lib;..\engine\Debug\blitz_core.lib;..\_deps\sdl3-build\Debug\SDL3-static.lib;kernel32.lib;user32.lib;gdi32.lib;winmm.lib;imm32.lib;ole32.lib;oleaut32.lib;version.lib;uuid.lib;advapi32.lib;setupapi.lib;shell32.lib;dinput8.lib;..\third_party\Debug\glad.lib;..\engine\Debug\blitz_math.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
       <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
       <DataExecutionPrevention></DataExecutionPrevention>
       <GenerateDebugInformation>true</GenerateDebugInformation>
       <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
       <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
-      <ImportLibrary>C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/sandbox/Debug/sandbox.lib</ImportLibrary>
+      <ImportLibrary>C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/sandbox/Debug/sandbox.lib</ImportLibrary>
       <LinkErrorReporting></LinkErrorReporting>
-      <ProgramDataBaseFile>C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/sandbox/Debug/sandbox.pdb</ProgramDataBaseFile>
+      <ProgramDataBaseFile>C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/sandbox/Debug/sandbox.pdb</ProgramDataBaseFile>
       <RandomizedBaseAddress></RandomizedBaseAddress>
       <SubSystem>Console</SubSystem>
     </Link>
@@ -145,8 +145,8 @@
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\engine;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-build\include-revision;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
-      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/third_party/glad/include" /external:I "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/imgui-src" /external:I "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/imgui-src/backends" /utf-8</AdditionalOptions>
+      <AdditionalIncludeDirectories>C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-build\include-revision;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/third_party/glad/include" /external:I "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/imgui-src" /external:I "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/imgui-src/backends" /utf-8</AdditionalOptions>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>Default</BasicRuntimeChecks>
       <BufferSecurityCheck></BufferSecurityCheck>
@@ -167,18 +167,18 @@
       <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
       <UseFullPaths>false</UseFullPaths>
       <WarningLevel>Level4</WarningLevel>
-      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;BLITZ_SHADER_DIR="C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/shaders";NOMINMAX;WIN32_LEAN_AND_MEAN;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;BLITZ_SHADER_DIR="C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/shaders";NOMINMAX;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
       <ObjectFileName>$(IntDir)</ObjectFileName>
       <DebugInformationFormat>
       </DebugInformationFormat>
       <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
     </ClCompile>
     <ResourceCompile>
-      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;BLITZ_SHADER_DIR=\"C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/shaders\";NOMINMAX;WIN32_LEAN_AND_MEAN;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\engine;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-build\include-revision;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-src\include;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\third_party\glad\include;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\imgui-src;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\imgui-src\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;BLITZ_SHADER_DIR=\"C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/shaders\";NOMINMAX;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-build\include-revision;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-src\include;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\third_party\glad\include;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\imgui-src;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\imgui-src\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\engine;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-build\include-revision;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-src\include;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\third_party\glad\include;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\imgui-src;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\imgui-src\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-build\include-revision;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-src\include;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\third_party\glad\include;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\imgui-src;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\imgui-src\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -186,16 +186,16 @@
       <ProxyFileName>%(Filename)_p.c</ProxyFileName>
     </Midl>
     <Link>
-      <AdditionalDependencies>..\engine\Release\blitz_core.lib;..\engine\Release\blitz_gui.lib;..\engine\Release\blitz_math.lib;..\engine\Release\blitz_core.lib;..\third_party\Release\glad.lib;..\Release\imgui.lib;..\_deps\sdl3-build\Release\SDL3-static.lib;kernel32.lib;user32.lib;gdi32.lib;winmm.lib;imm32.lib;ole32.lib;oleaut32.lib;version.lib;uuid.lib;advapi32.lib;setupapi.lib;shell32.lib;dinput8.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalDependencies>..\engine\Release\blitz_core.lib;..\engine\Release\blitz_gui.lib;..\engine\Release\blitz_math.lib;..\engine\Release\blitz_renderer.lib;..\engine\Release\blitz_camera.lib;..\Release\imgui.lib;..\engine\Release\blitz_core.lib;..\_deps\sdl3-build\Release\SDL3-static.lib;kernel32.lib;user32.lib;gdi32.lib;winmm.lib;imm32.lib;ole32.lib;oleaut32.lib;version.lib;uuid.lib;advapi32.lib;setupapi.lib;shell32.lib;dinput8.lib;..\third_party\Release\glad.lib;..\engine\Release\blitz_math.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
       <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
       <DataExecutionPrevention></DataExecutionPrevention>
       <GenerateDebugInformation>false</GenerateDebugInformation>
       <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
       <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
-      <ImportLibrary>C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/sandbox/Release/sandbox.lib</ImportLibrary>
+      <ImportLibrary>C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/sandbox/Release/sandbox.lib</ImportLibrary>
       <LinkErrorReporting></LinkErrorReporting>
-      <ProgramDataBaseFile>C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/sandbox/Release/sandbox.pdb</ProgramDataBaseFile>
+      <ProgramDataBaseFile>C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/sandbox/Release/sandbox.pdb</ProgramDataBaseFile>
       <RandomizedBaseAddress></RandomizedBaseAddress>
       <SubSystem>Console</SubSystem>
     </Link>
@@ -205,8 +205,8 @@
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\engine;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-build\include-revision;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
-      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/third_party/glad/include" /external:I "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/imgui-src" /external:I "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/imgui-src/backends" /utf-8</AdditionalOptions>
+      <AdditionalIncludeDirectories>C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-build\include-revision;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/third_party/glad/include" /external:I "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/imgui-src" /external:I "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/imgui-src/backends" /utf-8</AdditionalOptions>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>Default</BasicRuntimeChecks>
       <BufferSecurityCheck></BufferSecurityCheck>
@@ -227,18 +227,18 @@
       <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
       <UseFullPaths>false</UseFullPaths>
       <WarningLevel>Level4</WarningLevel>
-      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;BLITZ_SHADER_DIR="C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/shaders";NOMINMAX;WIN32_LEAN_AND_MEAN;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;BLITZ_SHADER_DIR="C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/shaders";NOMINMAX;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
       <ObjectFileName>$(IntDir)</ObjectFileName>
       <DebugInformationFormat>
       </DebugInformationFormat>
       <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
     </ClCompile>
     <ResourceCompile>
-      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;BLITZ_SHADER_DIR=\"C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/shaders\";NOMINMAX;WIN32_LEAN_AND_MEAN;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\engine;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-build\include-revision;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-src\include;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\third_party\glad\include;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\imgui-src;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\imgui-src\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;BLITZ_SHADER_DIR=\"C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/shaders\";NOMINMAX;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-build\include-revision;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-src\include;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\third_party\glad\include;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\imgui-src;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\imgui-src\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\engine;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-build\include-revision;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-src\include;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\third_party\glad\include;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\imgui-src;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\imgui-src\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-build\include-revision;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-src\include;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\third_party\glad\include;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\imgui-src;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\imgui-src\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -246,16 +246,16 @@
       <ProxyFileName>%(Filename)_p.c</ProxyFileName>
     </Midl>
     <Link>
-      <AdditionalDependencies>..\engine\MinSizeRel\blitz_core.lib;..\engine\MinSizeRel\blitz_gui.lib;..\engine\MinSizeRel\blitz_math.lib;..\engine\MinSizeRel\blitz_core.lib;..\third_party\MinSizeRel\glad.lib;..\MinSizeRel\imgui.lib;..\_deps\sdl3-build\MinSizeRel\SDL3-static.lib;kernel32.lib;user32.lib;gdi32.lib;winmm.lib;imm32.lib;ole32.lib;oleaut32.lib;version.lib;uuid.lib;advapi32.lib;setupapi.lib;shell32.lib;dinput8.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalDependencies>..\engine\MinSizeRel\blitz_core.lib;..\engine\MinSizeRel\blitz_gui.lib;..\engine\MinSizeRel\blitz_math.lib;..\engine\MinSizeRel\blitz_renderer.lib;..\engine\MinSizeRel\blitz_camera.lib;..\MinSizeRel\imgui.lib;..\engine\MinSizeRel\blitz_core.lib;..\_deps\sdl3-build\MinSizeRel\SDL3-static.lib;kernel32.lib;user32.lib;gdi32.lib;winmm.lib;imm32.lib;ole32.lib;oleaut32.lib;version.lib;uuid.lib;advapi32.lib;setupapi.lib;shell32.lib;dinput8.lib;..\third_party\MinSizeRel\glad.lib;..\engine\MinSizeRel\blitz_math.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
       <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
       <DataExecutionPrevention></DataExecutionPrevention>
       <GenerateDebugInformation>false</GenerateDebugInformation>
       <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
       <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
-      <ImportLibrary>C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/sandbox/MinSizeRel/sandbox.lib</ImportLibrary>
+      <ImportLibrary>C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/sandbox/MinSizeRel/sandbox.lib</ImportLibrary>
       <LinkErrorReporting></LinkErrorReporting>
-      <ProgramDataBaseFile>C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/sandbox/MinSizeRel/sandbox.pdb</ProgramDataBaseFile>
+      <ProgramDataBaseFile>C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/sandbox/MinSizeRel/sandbox.pdb</ProgramDataBaseFile>
       <RandomizedBaseAddress></RandomizedBaseAddress>
       <SubSystem>Console</SubSystem>
     </Link>
@@ -265,8 +265,8 @@
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\engine;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-build\include-revision;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
-      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/third_party/glad/include" /external:I "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/imgui-src" /external:I "C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/imgui-src/backends" /utf-8</AdditionalOptions>
+      <AdditionalIncludeDirectories>C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-build\include-revision;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/third_party/glad/include" /external:I "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/imgui-src" /external:I "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/imgui-src/backends" /utf-8</AdditionalOptions>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>Default</BasicRuntimeChecks>
       <BufferSecurityCheck></BufferSecurityCheck>
@@ -288,16 +288,16 @@
       <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
       <UseFullPaths>false</UseFullPaths>
       <WarningLevel>Level4</WarningLevel>
-      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;BLITZ_SHADER_DIR="C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/shaders";NOMINMAX;WIN32_LEAN_AND_MEAN;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;BLITZ_SHADER_DIR="C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/shaders";NOMINMAX;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
       <ObjectFileName>$(IntDir)</ObjectFileName>
       <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
     </ClCompile>
     <ResourceCompile>
-      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;BLITZ_SHADER_DIR=\"C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/shaders\";NOMINMAX;WIN32_LEAN_AND_MEAN;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\engine;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-build\include-revision;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-src\include;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\third_party\glad\include;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\imgui-src;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\imgui-src\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;BLITZ_SHADER_DIR=\"C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/shaders\";NOMINMAX;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-build\include-revision;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-src\include;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\third_party\glad\include;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\imgui-src;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\imgui-src\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\engine;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-build\include-revision;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-src\include;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\third_party\glad\include;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\imgui-src;C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\imgui-src\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-build\include-revision;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-src\include;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\third_party\glad\include;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\imgui-src;C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\imgui-src\backends;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -305,16 +305,16 @@
       <ProxyFileName>%(Filename)_p.c</ProxyFileName>
     </Midl>
     <Link>
-      <AdditionalDependencies>..\engine\RelWithDebInfo\blitz_core.lib;..\engine\RelWithDebInfo\blitz_gui.lib;..\engine\RelWithDebInfo\blitz_math.lib;..\engine\RelWithDebInfo\blitz_core.lib;..\third_party\RelWithDebInfo\glad.lib;..\RelWithDebInfo\imgui.lib;..\_deps\sdl3-build\RelWithDebInfo\SDL3-static.lib;kernel32.lib;user32.lib;gdi32.lib;winmm.lib;imm32.lib;ole32.lib;oleaut32.lib;version.lib;uuid.lib;advapi32.lib;setupapi.lib;shell32.lib;dinput8.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalDependencies>..\engine\RelWithDebInfo\blitz_core.lib;..\engine\RelWithDebInfo\blitz_gui.lib;..\engine\RelWithDebInfo\blitz_math.lib;..\engine\RelWithDebInfo\blitz_renderer.lib;..\engine\RelWithDebInfo\blitz_camera.lib;..\RelWithDebInfo\imgui.lib;..\engine\RelWithDebInfo\blitz_core.lib;..\_deps\sdl3-build\RelWithDebInfo\SDL3-static.lib;kernel32.lib;user32.lib;gdi32.lib;winmm.lib;imm32.lib;ole32.lib;oleaut32.lib;version.lib;uuid.lib;advapi32.lib;setupapi.lib;shell32.lib;dinput8.lib;..\third_party\RelWithDebInfo\glad.lib;..\engine\RelWithDebInfo\blitz_math.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
       <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
       <DataExecutionPrevention></DataExecutionPrevention>
       <GenerateDebugInformation>true</GenerateDebugInformation>
       <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
       <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
-      <ImportLibrary>C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/sandbox/RelWithDebInfo/sandbox.lib</ImportLibrary>
+      <ImportLibrary>C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/sandbox/RelWithDebInfo/sandbox.lib</ImportLibrary>
       <LinkErrorReporting></LinkErrorReporting>
-      <ProgramDataBaseFile>C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/sandbox/RelWithDebInfo/sandbox.pdb</ProgramDataBaseFile>
+      <ProgramDataBaseFile>C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/sandbox/RelWithDebInfo/sandbox.pdb</ProgramDataBaseFile>
       <RandomizedBaseAddress></RandomizedBaseAddress>
       <SubSystem>Console</SubSystem>
     </Link>
@@ -323,11 +323,11 @@
     </ProjectReference>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\sandbox\CMakeLists.txt">
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\sandbox\CMakeLists.txt">
       <UseUtf8Encoding>Always</UseUtf8Encoding>
-      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/sandbox/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/sandbox/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz -BC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin --check-stamp-file C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/sandbox/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Documents/GitHub/blitz-playground-renderer -BC:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin --check-stamp-file C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/sandbox/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -335,12 +335,12 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\sandbox\CMakeFiles\generate.stamp</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\sandbox\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/sandbox/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/sandbox/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz -BC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin --check-stamp-file C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/sandbox/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Documents/GitHub/blitz-playground-renderer -BC:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin --check-stamp-file C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/sandbox/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -348,12 +348,12 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\sandbox\CMakeFiles\generate.stamp</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\sandbox\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/sandbox/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/sandbox/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz -BC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin --check-stamp-file C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/sandbox/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Documents/GitHub/blitz-playground-renderer -BC:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin --check-stamp-file C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/sandbox/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -361,12 +361,12 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\sandbox\CMakeFiles\generate.stamp</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\sandbox\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/sandbox/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/sandbox/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz -BC:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin --check-stamp-file C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/sandbox/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Guest/Documents/GitHub/blitz-playground-renderer -BC:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin --check-stamp-file C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/sandbox/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -374,44 +374,53 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\sandbox\CMakeFiles\generate.stamp</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\CMakeFiles\cmake.verify_globs;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\sandbox\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
     </CustomBuild>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\sandbox\main.cpp" />
+    <ClCompile Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\sandbox\main.cpp" />
+    <ClCompile Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\sandbox\camera_controls.cpp" />
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>
-    <ProjectReference Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\ZERO_CHECK.vcxproj">
-      <Project>{07F8160D-056A-387C-AD4F-918078003ADF}</Project>
+    <ProjectReference Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\ZERO_CHECK.vcxproj">
+      <Project>{869D5CC5-9145-3365-A1C2-F759FE08DF39}</Project>
       <Name>ZERO_CHECK</Name>
       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </ProjectReference>
-    <ProjectReference Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\sdl3-build\SDL3-static.vcxproj">
-      <Project>{7E50EC90-A4E9-303E-ADE5-8F417A7C2BFE}</Project>
+    <ProjectReference Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-build\SDL3-static.vcxproj">
+      <Project>{7E71D034-F70F-31A2-9D94-E09CDD9899CA}</Project>
       <Name>SDL3-static</Name>
     </ProjectReference>
-    <ProjectReference Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\engine\blitz_core.vcxproj">
-      <Project>{76DA782E-12DC-3613-A0C2-63DBE4900177}</Project>
+    <ProjectReference Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\engine\blitz_camera.vcxproj">
+      <Project>{0F9E3559-7D1D-36C3-B282-D79CF9444119}</Project>
+      <Name>blitz_camera</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\engine\blitz_core.vcxproj">
+      <Project>{3A3BB4ED-F25D-3D0D-938B-172B37781944}</Project>
       <Name>blitz_core</Name>
     </ProjectReference>
-    <ProjectReference Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\engine\blitz_gui.vcxproj">
-      <Project>{4715A9C3-9B2F-35D5-99A1-BA4D4EAE8C82}</Project>
+    <ProjectReference Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\engine\blitz_gui.vcxproj">
+      <Project>{66F3D02F-A616-3F8F-844B-CA96BD197AFA}</Project>
       <Name>blitz_gui</Name>
     </ProjectReference>
-    <ProjectReference Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\engine\blitz_math.vcxproj">
-      <Project>{C6AB52CD-62E1-339C-B904-D65907698683}</Project>
+    <ProjectReference Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\engine\blitz_math.vcxproj">
+      <Project>{1DB5AC79-879A-3878-9AA6-A64F17A593C6}</Project>
       <Name>blitz_math</Name>
     </ProjectReference>
-    <ProjectReference Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\third_party\glad.vcxproj">
-      <Project>{86AFDCFC-4108-3487-B93D-405788C39C4A}</Project>
+    <ProjectReference Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\engine\blitz_renderer.vcxproj">
+      <Project>{0D892544-CAFC-3929-B62F-F562DC2C4CCD}</Project>
+      <Name>blitz_renderer</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\third_party\glad.vcxproj">
+      <Project>{A129FDF0-3BA8-3D0E-BAF5-3809C3AC32E9}</Project>
       <Name>glad</Name>
     </ProjectReference>
-    <ProjectReference Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\imgui.vcxproj">
-      <Project>{CB0B807F-B28E-3340-A7B1-06CC19D5B08D}</Project>
+    <ProjectReference Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\imgui.vcxproj">
+      <Project>{F278B872-352A-3DC5-A7CF-31E6DBB27796}</Project>
       <Name>imgui</Name>
     </ProjectReference>
   </ItemGroup>

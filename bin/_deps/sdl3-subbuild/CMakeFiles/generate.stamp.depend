@@ -1,8 +1,6 @@
 # CMake generation dependency list for this directory.
-C:/Program Files/CMake/share/cmake-4.5/Modules/CMakeDetermineSystem.cmake
 C:/Program Files/CMake/share/cmake-4.5/Modules/CMakeGenericSystem.cmake
 C:/Program Files/CMake/share/cmake-4.5/Modules/CMakeInitializeConfigs.cmake
-C:/Program Files/CMake/share/cmake-4.5/Modules/CMakeSystem.cmake.in
 C:/Program Files/CMake/share/cmake-4.5/Modules/CMakeSystemSpecificInformation.cmake
 C:/Program Files/CMake/share/cmake-4.5/Modules/CMakeSystemSpecificInitialize.cmake
 C:/Program Files/CMake/share/cmake-4.5/Modules/ExternalProject.cmake
@@ -17,6 +15,6 @@ C:/Program Files/CMake/share/cmake-4.5/Modules/ExternalProject/shared_internal_c
 C:/Program Files/CMake/share/cmake-4.5/Modules/Platform/Windows-Initialize.cmake
 C:/Program Files/CMake/share/cmake-4.5/Modules/Platform/Windows.cmake
 C:/Program Files/CMake/share/cmake-4.5/Modules/Platform/WindowsPaths.cmake
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/CMakeFiles/4.5.2/CMakeSystem.cmake
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/CMakeLists.txt
-C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/bin/_deps/sdl3-subbuild/sdl3-populate-prefix/tmp/sdl3-populate-mkdirs.cmake
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/CMakeFiles/4.5.2/CMakeSystem.cmake
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/CMakeLists.txt
+C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-subbuild/sdl3-populate-prefix/tmp/sdl3-populate-mkdirs.cmake

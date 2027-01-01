@@ -1,44 +1,44 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-subbuild\CMakeFiles\19cde4f696725ea0cb3813f20aa66fee\glm-populate-mkdir.rule">
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-subbuild\CMakeFiles\789379f0ba146d0d2694a995e49405f6\glm-populate-mkdir.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-subbuild\CMakeFiles\19cde4f696725ea0cb3813f20aa66fee\glm-populate-download.rule">
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-subbuild\CMakeFiles\789379f0ba146d0d2694a995e49405f6\glm-populate-download.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-subbuild\CMakeFiles\19cde4f696725ea0cb3813f20aa66fee\glm-populate-update.rule">
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-subbuild\CMakeFiles\789379f0ba146d0d2694a995e49405f6\glm-populate-update.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-subbuild\CMakeFiles\19cde4f696725ea0cb3813f20aa66fee\glm-populate-patch.rule">
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-subbuild\CMakeFiles\789379f0ba146d0d2694a995e49405f6\glm-populate-patch.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-subbuild\CMakeFiles\19cde4f696725ea0cb3813f20aa66fee\glm-populate-configure.rule">
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-subbuild\CMakeFiles\789379f0ba146d0d2694a995e49405f6\glm-populate-configure.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-subbuild\CMakeFiles\19cde4f696725ea0cb3813f20aa66fee\glm-populate-build.rule">
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-subbuild\CMakeFiles\789379f0ba146d0d2694a995e49405f6\glm-populate-build.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-subbuild\CMakeFiles\19cde4f696725ea0cb3813f20aa66fee\glm-populate-install.rule">
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-subbuild\CMakeFiles\789379f0ba146d0d2694a995e49405f6\glm-populate-install.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-subbuild\CMakeFiles\19cde4f696725ea0cb3813f20aa66fee\glm-populate-test.rule">
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-subbuild\CMakeFiles\789379f0ba146d0d2694a995e49405f6\glm-populate-test.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-subbuild\CMakeFiles\0253f4595e71f4369d074e8b048f827f\glm-populate-complete.rule">
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-subbuild\CMakeFiles\ab206eae1baf9d18ff1cf93d8e82d7d9\glm-populate-complete.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-subbuild\CMakeFiles\e83e530d5f9f035545d1c17c28af7b8f\glm-populate.rule">
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-subbuild\CMakeFiles\aa02a01481c7402a086af09ba92eb71b\glm-populate.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
-    <CustomBuild Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-subbuild\CMakeLists.txt" />
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-subbuild\CMakeLists.txt" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\_deps\glm-subbuild\CMakeFiles\glm-populate" />
+    <None Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\glm-subbuild\CMakeFiles\glm-populate" />
   </ItemGroup>
   <ItemGroup>
     <Filter Include="CMake Rules">
-      <UniqueIdentifier>{EB13F942-5CED-3177-AB28-69834D2F3E06}</UniqueIdentifier>
+      <UniqueIdentifier>{92EA0403-222F-320F-B5FD-AF90A530215A}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
 </Project>

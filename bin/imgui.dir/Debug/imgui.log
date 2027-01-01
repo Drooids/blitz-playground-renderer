@@ -1,10 +1,2 @@
-﻿  Building Custom Rule C:/Users/Guest/Downloads/blitz-engine-scaffold/blitz/CMakeLists.txt
-  imgui.cpp
-  imgui_draw.cpp
-  imgui_tables.cpp
-  imgui_widgets.cpp
-  imgui_demo.cpp
-  imgui_impl_sdl3.cpp
-  imgui_impl_opengl3.cpp
-  Generating Code...
-  imgui.vcxproj -> C:\Users\Guest\Downloads\blitz-engine-scaffold\blitz\bin\Debug\imgui.lib
+﻿  Building Custom Rule C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/CMakeLists.txt
+  imgui.vcxproj -> C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\Debug\imgui.lib
