@@ -19,7 +19,7 @@ Shaders are written in GLSL, in their own files in `shaders/`.
 
 Hardcoded shapes (triangle, quad, cube, plane), four small shaders, orbit/fly/ortho cameras,
 a GUI panel to pick shape/shader/camera, and shader hot reload. Nothing else: no model loading,
-no textures, no materials. See the checklist in [engine-plan.md](../engine-plan.md).
+no textures, no materials. See [stage 1](../plan/stage-1-basics.md).
 
 ## The four shaders
 

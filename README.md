@@ -3,8 +3,7 @@
 A small 3D game engine, written in C++ in a "C style" (plain structs and functions),
 built step by step as a way to learn graphics and engine programming.
 
-**Status:** stage 0 - the project builds, opens a window with a GUI panel, and the math
-tests exist but are red on purpose (you write the math). See `docs/engine-plan.md`.
+**Status:** see `docs/plan/README.md`. LLMs and new contributors start with `AGENTS.md`.
 
 ## Build (Windows, Visual Studio 2022 or 2026)
 

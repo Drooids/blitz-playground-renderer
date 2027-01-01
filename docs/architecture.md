@@ -8,7 +8,7 @@ cannot silently rot.
 
 Code is stacked in layers. **A module may only use modules in the same layer or below it. Never above.**
 
-    apps        sandbox/            learn/ (your hand-written exercises)
+    apps        sandbox/
     ------------------------------------------------------------------------
     layer 1     renderer            gui              camera
                  shader, mesh        ImGui wrapper    orbit / fly, view + projection
@@ -34,7 +34,7 @@ The single source of truth is `tools/module_deps.txt`:
 | `gui` | `core` |
 | `camera` | `math` |
 
-`sandbox/`, `learn/` and `tests/` are applications of the engine and may include anything.
+`sandbox/` and `tests/` are applications of the engine and may include anything.
 
 ## The modules today
 
@@ -45,6 +45,21 @@ The single source of truth is `tools/module_deps.txt`:
 | `renderer` | Shader programs and meshes | `shader.h` `mesh.h` | `test_renderer_gl` (draws and reads pixels) | [renderer](modules/renderer.md) |
 | `gui` | Debug panel (Dear ImGui wrapper) | `gui.h` | manual checklist (no logic of its own) | [gui](modules/gui.md) |
 | `camera` | Orbit and fly cameras, view and projection matrices (no SDL, no OpenGL) | `camera.h` | `test_camera` (pure maths); input mapping via manual checklist | [camera](modules/camera.md) |
+
+## Planned modules
+
+Not built yet. Add each to `tools/module_deps.txt` when its folder is created.
+
+| Module | Stage | May include |
+| --- | --- | --- |
+| `geom` (CPU mesh data) | 1 | `math` |
+| `gen_shapes`, `gen_door` | 2 | `math`, `geom` |
+| `assets` | 3 | `core`, `math`, `geom` |
+| `scene` | 4 | `math`, `geom` |
+| `theme` | 5 | `core`, `math` |
+| `collision` | 7 | `math`, `geom` |
+
+`renderer` will also include `geom`. Apps (`sandbox`, `workbench`, `game`) connect `scene`, `theme` and `renderer`.
 
 ## One frame, from top to bottom
 
@@ -67,7 +82,6 @@ Details: [testing.md](testing.md).
 
     engine/<module>/   the module's code (headers are the public contract)
     sandbox/           the app we run while learning
-    learn/             hand-written exercises (see decision D-0007)
     tests/             all tests, one program per area; blitz_test.h and gl_test.h are the helpers
     docs/              this documentation; docs/decisions/ explains WHY
     shaders/           GLSL files read at run time

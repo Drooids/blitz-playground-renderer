@@ -1,5 +1,5 @@
 # D-0007 Two tracks: `learn/` and `engine/`
-Status: Accepted
+Status: Superseded by D-0011
 Date: 2026-12-31
 
 ## Context

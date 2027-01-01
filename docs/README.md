@@ -6,7 +6,7 @@ know, that is a bug in the page: write it in `learning-notes/` and fix the page.
 ## Reading order
 
 1. [getting-started.md](getting-started.md) - build it and run it.
-2. [engine-plan.md](engine-plan.md) - the plan: decisions, stages, the two tracks, what is parked for later.
+2. [engine-plan.md](engine-plan.md) - direction and lasting decisions. [plan/](plan/README.md) - stages and status.
 3. [architecture.md](architecture.md) - layers, who may include whom, how to add a module.
 4. [module-standard.md](module-standard.md) - the rules every module follows, and the definition of done.
 5. [testing.md](testing.md) - how we test, how to run tests, how to write one, what is not covered.

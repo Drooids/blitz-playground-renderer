@@ -29,3 +29,6 @@ Template (keep each record under one screen):
 | [D-0008](0008-tests-for-every-module.md) | Every module has tests; GPU code is tested headless |
 | [D-0009](0009-layered-dependencies-checked-by-script.md) | Module layers are checked by a script |
 | [D-0010](0010-camera-conventions.md) | Camera: yaw/pitch, one struct with two modes, no input inside |
+| [D-0011](0011-work-split.md) | Work split between AI and Dren |
+| [D-0012](0012-materials-are-data-themes.md) | Materials are data; themes change the look |
+| [D-0013](0013-generators-as-libraries.md) | Generators are libraries in one workbench |
