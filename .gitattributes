@@ -1,0 +1,11 @@
+# Let git handle line endings (CRLF on Windows checkouts, LF in the repository).
+* text=auto
+*.bat text eol=crlf
+*.sln text eol=crlf
+# Never touch binary files.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gltf text
+*.glb binary
+*.zip binary

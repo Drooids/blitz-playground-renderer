@@ -1,0 +1,8 @@
+# Which engine modules may include which others. One line per module:  name: allowed modules
+# Read by tools/check_deps.py (run by CTest as "dependency_rules"). See docs/architecture.md.
+# Lower layers first. A module may include only the modules listed after its name.
+core:
+math:
+renderer: core math
+gui: core
+camera: math

@@ -1,0 +1,14 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/cmake_install.cmake",
+		"C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/sdl3-build/cmake_install.cmake",
+		"C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/glm-build/cmake_install.cmake",
+		"C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/glm-build/glm/cmake_install.cmake",
+		"C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/third_party/cmake_install.cmake",
+		"C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/engine/cmake_install.cmake",
+		"C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/sandbox/cmake_install.cmake",
+		"C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/tests/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

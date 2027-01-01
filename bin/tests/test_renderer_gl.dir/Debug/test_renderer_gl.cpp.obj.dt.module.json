@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "test_renderer_gl.dir\\Debug\\test_renderer_gl.cpp.obj.dt.obj",
+            "outputs": [
+                "test_renderer_gl.dir\\Debug\\test_renderer_gl.cpp.obj.dt.module.json",
+                "test_renderer_gl.dir\\Debug\\test_renderer_gl.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

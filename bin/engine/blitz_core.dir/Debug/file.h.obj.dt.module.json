@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "blitz_core.dir\\Debug\\file.h.obj.dt.obj",
+            "outputs": [
+                "blitz_core.dir\\Debug\\file.h.obj.dt.module.json",
+                "blitz_core.dir\\Debug\\file.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

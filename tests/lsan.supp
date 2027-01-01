@@ -1,0 +1,9 @@
+# LeakSanitizer suppressions (used automatically when building with BLITZ_SANITIZE).
+# Only THIRD-PARTY allocations that are never freed by design belong here. Never add engine code.
+#
+# SDL's headless "offscreen" video driver + Mesa's EGL allocate a context-wide object at start-up
+# and keep it until the process exits. This only happens in headless test runs (no desktop).
+leak:SDL_EGL_InitializeOffscreen
+# Mesa's software renderer (llvmpipe) keeps some compiler data until exit. Third-party, headless only.
+leak:libLLVM
+leak:libgallium

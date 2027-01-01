@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/glm-subbuild/CMakeFiles/glm-populate"
+		},
+		{
+			"file" : "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/glm-subbuild/CMakeFiles/aa02a01481c7402a086af09ba92eb71b/glm-populate.rule"
+		},
+		{
+			"file" : "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/glm-subbuild/CMakeFiles/ab206eae1baf9d18ff1cf93d8e82d7d9/glm-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/glm-subbuild/CMakeFiles/789379f0ba146d0d2694a995e49405f6/glm-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/glm-subbuild/CMakeFiles/789379f0ba146d0d2694a995e49405f6/glm-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/glm-subbuild/CMakeFiles/789379f0ba146d0d2694a995e49405f6/glm-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/glm-subbuild/CMakeFiles/789379f0ba146d0d2694a995e49405f6/glm-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/glm-subbuild/CMakeFiles/789379f0ba146d0d2694a995e49405f6/glm-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/glm-subbuild/CMakeFiles/789379f0ba146d0d2694a995e49405f6/glm-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/glm-subbuild/CMakeFiles/789379f0ba146d0d2694a995e49405f6/glm-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/Guest/Documents/GitHub/blitz-playground-renderer/bin/_deps/glm-subbuild/CMakeFiles/789379f0ba146d0d2694a995e49405f6/glm-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"glm-populate"
+		],
+		"name" : "glm-populate"
+	}
+}

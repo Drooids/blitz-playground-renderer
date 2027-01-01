@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Solution>
+	<Configurations>
+		<BuildType Name="Debug"/>
+		<BuildType Name="Release"/>
+		<BuildType Name="MinSizeRel"/>
+		<BuildType Name="RelWithDebInfo"/>
+		<Platform Name="x64"/>
+	</Configurations>
+	<Project Path="_deps/sdl3-build/SDL3-static.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="7e71d034-f70f-31a2-9d94-e09cdd9899ca">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="engine/blitz_camera.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="0f9e3559-7d1d-36c3-b282-d79cf9444119">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="engine/blitz_math.vcxproj"/>
+	</Project>
+	<Project Path="engine/blitz_core.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="3a3bb4ed-f25d-3d0d-938b-172b37781944">
+		<BuildDependency Project="_deps/sdl3-build/SDL3-static.vcxproj"/>
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="third_party/glad.vcxproj"/>
+	</Project>
+	<Project Path="engine/blitz_gui.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="66f3d02f-a616-3f8f-844b-ca96bd197afa">
+		<BuildDependency Project="_deps/sdl3-build/SDL3-static.vcxproj"/>
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="engine/blitz_core.vcxproj"/>
+		<BuildDependency Project="third_party/glad.vcxproj"/>
+		<BuildDependency Project="imgui.vcxproj"/>
+	</Project>
+	<Project Path="engine/blitz_math.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="1db5ac79-879a-3878-9aa6-a64f17a593c6">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="engine/blitz_renderer.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="0d892544-cafc-3929-b62f-f562dc2c4ccd">
+		<BuildDependency Project="_deps/sdl3-build/SDL3-static.vcxproj"/>
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="engine/blitz_core.vcxproj"/>
+		<BuildDependency Project="third_party/glad.vcxproj"/>
+	</Project>
+	<Project Path="third_party/glad.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="a129fdf0-3ba8-3d0e-baf5-3809c3ac32e9">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="imgui.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="f278b872-352a-3dc5-a7cf-31e6dbb27796">
+		<BuildDependency Project="_deps/sdl3-build/SDL3-static.vcxproj"/>
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="sandbox/sandbox.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="ed770a91-ec95-386a-8e65-6aeba62731e6">
+		<BuildDependency Project="_deps/sdl3-build/SDL3-static.vcxproj"/>
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="engine/blitz_camera.vcxproj"/>
+		<BuildDependency Project="engine/blitz_core.vcxproj"/>
+		<BuildDependency Project="engine/blitz_gui.vcxproj"/>
+		<BuildDependency Project="engine/blitz_math.vcxproj"/>
+		<BuildDependency Project="engine/blitz_renderer.vcxproj"/>
+		<BuildDependency Project="third_party/glad.vcxproj"/>
+		<BuildDependency Project="imgui.vcxproj"/>
+	</Project>
+	<Project Path="tests/test_camera.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="e13eb9dc-c0a0-3968-a753-7b37ebf473db">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="engine/blitz_camera.vcxproj"/>
+		<BuildDependency Project="engine/blitz_math.vcxproj"/>
+	</Project>
+	<Project Path="tests/test_file.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="c0960949-84ed-3fda-ae25-f84329c2b468">
+		<BuildDependency Project="_deps/sdl3-build/SDL3-static.vcxproj"/>
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="engine/blitz_core.vcxproj"/>
+		<BuildDependency Project="third_party/glad.vcxproj"/>
+	</Project>
+	<Project Path="tests/test_math.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="4bebe296-eea3-32d8-9f96-7d85d9750a27">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="engine/blitz_math.vcxproj"/>
+	</Project>
+	<Project Path="tests/test_math_properties.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="a13bcd3e-8dac-3e66-8edd-dbb334ae85e2">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="engine/blitz_math.vcxproj"/>
+	</Project>
+	<Project Path="tests/test_renderer_gl.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="e60e1db4-1516-308f-b90c-c274bc230256">
+		<BuildDependency Project="_deps/sdl3-build/SDL3-static.vcxproj"/>
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="engine/blitz_core.vcxproj"/>
+		<BuildDependency Project="engine/blitz_renderer.vcxproj"/>
+		<BuildDependency Project="third_party/glad.vcxproj"/>
+	</Project>
+	<Folder Name="/CMakePredefinedTargets/">
+		<Project Path="ALL_BUILD.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="aa044bea-3d11-3613-a52f-3f19fa031c7f" DefaultStartup="true">
+			<BuildDependency Project="_deps/sdl3-build/SDL3-static.vcxproj"/>
+			<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+			<BuildDependency Project="engine/blitz_camera.vcxproj"/>
+			<BuildDependency Project="engine/blitz_core.vcxproj"/>
+			<BuildDependency Project="engine/blitz_gui.vcxproj"/>
+			<BuildDependency Project="engine/blitz_math.vcxproj"/>
+			<BuildDependency Project="engine/blitz_renderer.vcxproj"/>
+			<BuildDependency Project="third_party/glad.vcxproj"/>
+			<BuildDependency Project="imgui.vcxproj"/>
+			<BuildDependency Project="sandbox/sandbox.vcxproj"/>
+			<BuildDependency Project="tests/test_camera.vcxproj"/>
+			<BuildDependency Project="tests/test_file.vcxproj"/>
+			<BuildDependency Project="tests/test_math.vcxproj"/>
+			<BuildDependency Project="tests/test_math_properties.vcxproj"/>
+			<BuildDependency Project="tests/test_renderer_gl.vcxproj"/>
+			<Build Solution="Debug|*" Project="false"/>
+			<Build Solution="Release|*" Project="false"/>
+			<Build Solution="MinSizeRel|*" Project="false"/>
+			<Build Solution="RelWithDebInfo|*" Project="false"/>
+		</Project>
+		<Project Path="RUN_TESTS.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="e9bb794f-2024-3d65-ac42-bddcc8e52697">
+			<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+			<Build Solution="Debug|*" Project="false"/>
+			<Build Solution="Release|*" Project="false"/>
+			<Build Solution="MinSizeRel|*" Project="false"/>
+			<Build Solution="RelWithDebInfo|*" Project="false"/>
+		</Project>
+		<Project Path="ZERO_CHECK.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="869d5cc5-9145-3365-a1c2-f759fe08df39"/>
+	</Folder>
+</Solution>
