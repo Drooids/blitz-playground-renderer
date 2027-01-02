@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\dfec254a2b01d4c38dd2cc575c506f6a\sdl3-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\dfec254a2b01d4c38dd2cc575c506f6a\sdl3-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\dfec254a2b01d4c38dd2cc575c506f6a\sdl3-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\dfec254a2b01d4c38dd2cc575c506f6a\sdl3-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\dfec254a2b01d4c38dd2cc575c506f6a\sdl3-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\dfec254a2b01d4c38dd2cc575c506f6a\sdl3-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\dfec254a2b01d4c38dd2cc575c506f6a\sdl3-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\dfec254a2b01d4c38dd2cc575c506f6a\sdl3-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\9e3c0a1fd037163090b9ab9f0f3e4281\sdl3-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\c9880db7fb5c0f0070f5606e1d7410a9\sdl3-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\_deps\sdl3-subbuild\CMakeFiles\sdl3-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{BDD53A5F-8E09-3499-AF7D-030C92DCF3AA}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

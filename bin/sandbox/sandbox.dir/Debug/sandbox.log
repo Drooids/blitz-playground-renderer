@@ -1,4 +1,5 @@
 ﻿  camera_controls.cpp
   main.cpp
   Generating Code...
+  LINK : program database C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\sandbox\Debug\sandbox.pdb missing; performing full link
   sandbox.vcxproj -> C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\sandbox\Debug\sandbox.exe
