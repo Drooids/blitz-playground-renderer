@@ -137,5 +137,5 @@ void shader_set_mat4(unsigned int program, const char* name, const float* matrix
     if (loc < 0) {
         return; // Uniform unused/optimized out or misspelled.
     }
-    glUniformMatrix4fv(loc, 1, GL_FALSE, matrix);
+    glProgramUniformMatrix4fv(program, loc, 1, GL_FALSE, matrix);
 }
