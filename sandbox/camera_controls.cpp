@@ -53,10 +53,12 @@ void camera_controls_panel(Camera* cam, CameraControls* c) {
     ImGui::SameLine();
     if (ImGui::Button("2D view")) camera_set_2d_view(cam);
 
-    if (cam->orthographic) ImGui::DragFloat("Visible height", &cam->ortho_height, 0.05f, 0.1f, 100.0f);
-    else ImGui::SliderAngle("Field of view", &cam->fov_y, 20.0f, 120.0f);
-    ImGui::DragFloatRange2("Near / far", &cam->z_near, &cam->z_far, 0.05f, 0.01f, 1000.0f);
-    if (cam->mode == CAMERA_ORBIT) ImGui::DragFloat("Distance", &cam->distance, 0.05f, 0.1f, 1000.0f);
+    if (cam->orthographic) ImGui::DragFloat("Visible height", &cam->ortho_height, 0.05f, 0.1f, 100.0f, "%.2f", ImGuiSliderFlags_AlwaysClamp);
+    else ImGui::SliderAngle("Field of view", &cam->fov_y, 20.0f, 120.0f, "%.0f deg", ImGuiSliderFlags_AlwaysClamp);
+    ImGui::DragFloatRange2("Near / far", &cam->z_near, &cam->z_far, 0.05f, 0.01f, 1000.0f, "%.2f", nullptr,
+                           ImGuiSliderFlags_AlwaysClamp);
+    if (cam->mode == CAMERA_ORBIT) ImGui::DragFloat("Distance", &cam->distance, 0.05f, 0.1f, 1000.0f, "%.2f",
+                                                       ImGuiSliderFlags_AlwaysClamp);
 
     ImGui::SliderFloat("Mouse sensitivity", &c->mouse_sensitivity, 0.001f, 0.02f, "%.3f");
     ImGui::SliderFloat("Fly speed", &c->move_speed, 0.5f, 20.0f);

@@ -10,10 +10,10 @@ Earlier work, done: math library, triangle, shaders from files, camera maths.
 
 | Id | Task | Owner | Tests | Status |
 | --- | --- | --- | --- | --- |
-| 1.1 | Enable depth testing | AI | GL: near triangle wins regardless of draw order | todo |
-| 1.2 | Wire camera controls into the sandbox (steps in `modules/camera.md`) | AI | manual checklist | todo |
-| 1.3 | Stop near equalling far in the panel, including typed input | AI | unit: projection stays finite | todo |
-| 1.4 | `mesh_create` reports OpenGL failures, or its header promises less | AI | GL: failure case | todo |
+| 1.1 | Enable depth testing | AI | GL: near triangle wins regardless of draw order | done |
+| 1.2 | Wire camera controls into the sandbox (steps in `modules/camera.md`) | AI | manual checklist | code done, visual check pending |
+| 1.3 | Stop near equalling far in the panel, including typed input | AI | unit: projection stays finite | done |
+| 1.4 | `mesh_create` header states only what is checked | AI | GL: bad arguments | done |
 | 1.5 | `todo` test label; migrate module pages to Concept and Technical; script that checks pages and headings | AI | `ctest` | todo |
 | 1.6 | `geom` module: `MeshData` (position, normal, uv, color, indices); indexed drawing | AI | unit and GL | todo |
 | 1.7 | Box generator fills `MeshData` | Dren | counts, indices in range, unit normals | todo |

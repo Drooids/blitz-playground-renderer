@@ -1,2 +1,5 @@
 ﻿  shader.cpp
+  mesh.cpp
+  state.cpp
+  Generating Code...
   blitz_renderer.vcxproj -> C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\bin\engine\Debug\blitz_renderer.lib

@@ -234,5 +234,15 @@ int main() {
         blitz_check(ok, "1000 random-ish rotations and zooms never produce NaN");
     }
 
+    {
+        Camera c;
+        c.z_near = 5.0f;
+        c.z_far = 5.0f;
+        blitz_check(mat_finite(camera_projection_matrix(&c, 1.0f)), "near == far still gives a finite matrix");
+        c.z_near = 0.0f;
+        c.z_far = -1.0f;
+        c.orthographic = true;
+        blitz_check(mat_finite(camera_projection_matrix(&c, 1.0f)), "bad near and far are corrected in ortho too");
+    }
     return blitz_finish();
 }

@@ -23,6 +23,6 @@ target_link_libraries(blitz_gui PUBLIC blitz_core imgui)
 blitz_set_warnings(blitz_gui)
 
 # ---- renderer: meshes and shaders (stage 1, see docs/modules/renderer.md) -----
-add_library(blitz_renderer STATIC renderer/shader.cpp renderer/mesh.cpp)
+add_library(blitz_renderer STATIC renderer/shader.cpp renderer/mesh.cpp renderer/state.cpp)
 target_link_libraries(blitz_renderer PUBLIC blitz_core)   # blitz_core brings glad along
 blitz_set_warnings(blitz_renderer)

@@ -17,7 +17,8 @@ struct Mesh {
 };
 
 // Copies `vertex_count` vertices to the GPU. `positions` holds 3 floats per vertex: x, y, z.
-// Returns false if anything went wrong.
+// Returns false (and logs) if `positions` is null or `vertex_count` is not positive.
+// OpenGL failures are not detected here; debug builds report them through the debug callback.
 bool mesh_create(Mesh* m, const float* positions, int vertex_count);
 
 // Draws the mesh as triangles with whatever shader program is currently in use.

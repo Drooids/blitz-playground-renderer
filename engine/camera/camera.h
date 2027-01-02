@@ -72,4 +72,5 @@ void camera_set_2d_view(Camera* c);
 Mat4 camera_view_matrix(const Camera* c);
 
 // `aspect` = window width / height. Zero, negative or NaN (a minimised window) is treated as 1.
+// z_near and z_far are corrected to 0 < near < far for the matrix; the fields are not changed.
 Mat4 camera_projection_matrix(const Camera* c, float aspect);

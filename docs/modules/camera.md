@@ -1,7 +1,7 @@
 # camera: orbit and fly cameras
 
 Files: `engine/camera/camera.h`, `camera.cpp` (the module); `sandbox/camera_controls.h`, `.cpp` (input and panel, app side)
-Status: **working** as maths and fully tested. It appears on screen once step 5 (matrices to the shader) is done.
+Status: **working** as maths and fully tested. Wired into the sandbox; it moves geometry once task 1.9 is done.
 
 ## Purpose
 
@@ -59,7 +59,7 @@ Objects kept at z = 0 then behave like a flat 2D scene.
 
 - No roll, smoothing or inertia, and no panning (you can set `target` yourself).
 - No collision: the fly camera passes through everything.
-- `z_near` must be greater than 0 and less than `z_far`; this is not validated.
+- The projection corrects `z_near` and `z_far` to 0 < near < far; the struct fields are left as they are.
 - The GUI panel edits fields directly (`distance`, `fov_y`, ...). Only the functions keep the invariants (pitch range, positive distance), so the panel limits its sliders to safe ranges.
 - One camera at a time; no camera stack or blending.
 
@@ -79,13 +79,7 @@ in orbit mode, mode switching keeping the view both ways, projection choice, a b
 1000 rough rotations and zooms never producing NaN.
 Not covered automatically: the keyboard and mouse mapping in `camera_controls.cpp` (see the manual checklist in [testing.md](../testing.md)).
 
-## Using it in the sandbox (five small edits to `sandbox/main.cpp`)
+## In the sandbox
 
-1. `#include "camera_controls.h"` with the other includes.
-2. Before the main loop: `Camera camera;` and `CameraControls camera_controls;`
-3. In the event loop, after `gui_process_event(&e);`: `camera_controls_handle_event(&camera_controls, &e);`
-4. After `window_update_size(&window);`: `camera_controls_update(&camera, &camera_controls, dt, gui_wants_mouse(), gui_wants_keyboard());`
-5. In the panel, after the Wireframe checkbox: `camera_controls_panel(&camera, &camera_controls);`
-
-The panel shows the mode, projection and both matrices, and they change as you drag with the right mouse button. The triangle does not
-move yet: that happens when you do step 5 and send the matrices to the shader.
+`sandbox/main.cpp` drives the camera through `camera_controls`. The panel shows both matrices. The triangle
+does not move until task 1.9 sends them to the shader.

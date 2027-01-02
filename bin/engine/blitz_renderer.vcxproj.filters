@@ -7,6 +7,9 @@
     <ClCompile Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine\renderer\mesh.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine\renderer\state.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <CustomBuild Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine\CMakeLists.txt" />

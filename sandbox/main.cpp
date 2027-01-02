@@ -6,16 +6,19 @@
 // Search for "STAGE 1" for later steps.
 #include <glad/gl.h>
 
+#include "camera_controls.h"
 #include "core/log.h"
 #include "core/window.h"
 #include "gui/gui.h"
 #include "renderer/mesh.h"
 #include "renderer/shader.h"
+#include "renderer/state.h"
 
 int main(int, char**) {
     Window window;
     if (!window_create(&window, "Blitz sandbox", 1280, 720)) return 1;
     if (!gui_init(&window)) return 1;
+    renderer_set_defaults();
 
     LOG_INFO("OpenGL %s on %s", reinterpret_cast<const char*>(glGetString(GL_VERSION)),
              reinterpret_cast<const char*>(glGetString(GL_RENDERER)));
@@ -41,6 +44,8 @@ int main(int, char**) {
 
     float clear_color[3] = {0.10f, 0.12f, 0.16f};
     bool wireframe = false;
+    Camera camera;
+    CameraControls camera_controls;
     bool show_imgui_demo = false;
     Uint64 last_ticks = SDL_GetPerformanceCounter();
 
@@ -50,6 +55,7 @@ int main(int, char**) {
         SDL_Event e;
         while (SDL_PollEvent(&e)) {
             gui_process_event(&e);
+            camera_controls_handle_event(&camera_controls, &e);
             window_handle_event(&window, &e);
         }
 
@@ -61,6 +67,7 @@ int main(int, char**) {
 
         // 3) DRAW the 3D scene.
         window_update_size(&window);
+        camera_controls_update(&camera, &camera_controls, dt, gui_wants_mouse(), gui_wants_keyboard());
         glViewport(0, 0, window.width, window.height);
         glClearColor(clear_color[0], clear_color[1], clear_color[2], 1.0f);
         glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
@@ -82,6 +89,7 @@ int main(int, char**) {
         ImGui::Text("Framebuffer: %d x %d", window.width, window.height);
         ImGui::ColorEdit3("Clear colour", clear_color);
         ImGui::Checkbox("Wireframe", &wireframe);
+        camera_controls_panel(&camera, &camera_controls);
 
         ImGui::Separator();
         ImGui::Text("Shader: %s", shader.program != 0 ? "loaded" : "NOT loaded");

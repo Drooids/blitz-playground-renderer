@@ -2,6 +2,8 @@
 
 Files: `engine/renderer/shader.*`, `engine/renderer/mesh.*` - Status: **stage 1, step 3 (shaders from files) in progress**; later steps are still the plan.
 
+`renderer_set_defaults()` (`state.h`) turns on depth testing; call it once after the context exists.
+
 ## How the GPU draws a triangle (the short version)
 
 1. We put **vertices** (points with positions, maybe colours and normals) into a **buffer** on the GPU.

@@ -11,6 +11,7 @@
 #include "gl_test.h"
 #include "renderer/mesh.h"
 #include "renderer/shader.h"
+#include "renderer/state.h"
 
 static const char* kVertex = R"(#version 450 core
 layout(location = 0) in vec3 a_position;
@@ -137,6 +138,25 @@ int main() {
                 "a missing file fails cleanly with a message");
     blitz_check(std::strstr(missing.error, "no_such_file.vert.glsl") != nullptr,
                 "...and the message names the file that could not be read");
+
+    // ---- depth: the near triangle wins even when the far one is drawn last -------------------------
+    renderer_set_defaults();
+    const float near_tri[9] = {-0.5f, -0.5f, -0.5f, 0.5f, -0.5f, -0.5f, 0.0f, 0.5f, -0.5f};
+    const float far_tri[9] = {-0.5f, -0.5f, 0.5f, 0.5f, -0.5f, 0.5f, 0.0f, 0.5f, 0.5f};
+    Mesh near_mesh, far_mesh;
+    blitz_check(mesh_create(&near_mesh, near_tri, 3) && mesh_create(&far_mesh, far_tri, 3), "depth test meshes are created");
+    if (good && green) {
+        gl_test_clear(&gl, 0.0f, 0.0f, 1.0f);
+        glUseProgram(good);    // orange, near
+        mesh_draw(&near_mesh);
+        glUseProgram(green);   // green, far
+        mesh_draw(&far_mesh);
+        gl_test_read_pixel(&gl, gl.width / 2, gl.height / 2, center);
+        glUseProgram(0);
+        blitz_check(gl_test_pixel_is(center, 255, 128, 51), "the near triangle hides the far one drawn after it");
+    }
+    mesh_destroy(&near_mesh);
+    mesh_destroy(&far_mesh);
 
     // ---- clean up, and check the driver never complained ------------------------------------------
     shader_destroy(&shader);

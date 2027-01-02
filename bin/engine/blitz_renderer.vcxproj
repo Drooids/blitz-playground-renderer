@@ -318,6 +318,7 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
   <ItemGroup>
     <ClCompile Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine\renderer\shader.cpp" />
     <ClCompile Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine\renderer\mesh.cpp" />
+    <ClCompile Include="C:\Users\Guest\Documents\GitHub\blitz-playground-renderer\engine\renderer\state.cpp" />
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>

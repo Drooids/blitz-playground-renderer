@@ -87,10 +87,13 @@ Mat4 camera_view_matrix(const Camera* c) {
 
 Mat4 camera_projection_matrix(const Camera* c, float aspect) {
     if (!(aspect > 0.0f)) aspect = 1.0f;   // also catches NaN
+    // Keep 0 < near < far whatever was typed into the fields. Written so that NaN is replaced too.
+    const float z_near = c->z_near > 0.001f ? c->z_near : 0.001f;
+    const float z_far = c->z_far > z_near + 0.01f ? c->z_far : z_near + 0.01f;
     if (c->orthographic) {
         const float half_h = c->ortho_height * 0.5f;
         const float half_w = half_h * aspect;
-        return mat4_ortho(-half_w, half_w, -half_h, half_h, c->z_near, c->z_far);
+        return mat4_ortho(-half_w, half_w, -half_h, half_h, z_near, z_far);
     }
-    return mat4_perspective(c->fov_y, aspect, c->z_near, c->z_far);
+    return mat4_perspective(c->fov_y, aspect, z_near, z_far);
 }
