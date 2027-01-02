@@ -24,7 +24,7 @@ bool mesh_create(Mesh* m, const float* positions, int vertex_count) {
     glCreateVertexArrays(1, &m->vao);
     glVertexArrayVertexBuffer(m->vao, /*binding slot*/ 0, m->vbo, /*offset*/ 0, stride);
 
-    // TODO(step2-B): describe attribute 0 (the position). Three calls, all on m->vao:
+    // Describe attribute 0 (the position). Three calls, all on m->vao:
     //   1. glVertexArrayAttribFormat(vao, attribute 0, 3 components, GL_FLOAT, GL_FALSE, byte offset 0)
     //        -> "attribute 0 is made of 3 floats". (GL_FALSE: do not normalise.)
     //   2. glVertexArrayAttribBinding(vao, attribute 0, binding slot 0)
@@ -43,7 +43,7 @@ bool mesh_create(Mesh* m, const float* positions, int vertex_count) {
 }
 
 void mesh_draw(const Mesh* m) {
-    // TODO(step2-D): the draw call. Two lines:
+    // The draw call. Two lines:
     //   1. glBindVertexArray(m->vao)                          - "use these reading instructions"
     //   2. glDrawArrays(GL_TRIANGLES, first vertex 0, m->vertex_count)
     //        - "take vertices in groups of three, make triangles". This is what finally runs
