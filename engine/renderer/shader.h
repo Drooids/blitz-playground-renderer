@@ -51,5 +51,9 @@ bool shader_load(Shader* s, const char* vertex_path, const char* fragment_path);
 // old one. On failure the old program is KEPT and s->error is filled in.
 bool shader_reload(Shader* s);
 
+// Sets a mat4 uniform on `program`. A name the shader does not use is ignored.
+// `matrix` points to 16 floats, column-major (Mat4::m).
+void shader_set_mat4(unsigned int program, const char* name, const float* matrix);
+
 // Frees the program and clears the struct. Call BEFORE window_destroy.
 void shader_destroy(Shader* s);

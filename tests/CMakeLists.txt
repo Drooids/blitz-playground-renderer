@@ -14,6 +14,12 @@ blitz_add_test(test_file SOURCES test_file.cpp LIBS blitz_core)
 # ---- GL tests: need an OpenGL 4.5 context (a hidden window; software GL on a server) -----
 blitz_add_test(test_renderer_gl GL SOURCES test_renderer_gl.cpp LIBS blitz_renderer)
 
+# ---- geom
+blitz_add_test(test_plane SOURCES test_plane.cpp LIBS blitz_geom)
+blitz_add_test(test_box TODO SOURCES test_box.cpp LIBS blitz_geom)                       # task 1.7
+blitz_add_test(test_transform_gl GL TODO SOURCES test_transform_gl.cpp LIBS blitz_renderer)  # task 1.9
+target_compile_definitions(test_transform_gl PRIVATE BLITZ_SHADER_DIR="${PROJECT_SOURCE_DIR}/shaders")
+
 # ---- architecture rule: modules may only include headers from the layers below them --------
 find_package(Python3 COMPONENTS Interpreter QUIET)
 if(Python3_Interpreter_FOUND)

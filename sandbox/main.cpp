@@ -26,21 +26,20 @@ int main(int, char**) {
 
     // ---- Build the things we draw (once, before the loop) ----------------------------
     // BLITZ_SHADER_DIR is set in sandbox/CMakeLists.txt. Two string literals written next to
-    // each other are joined by the compiler, so this builds ".../shaders/flat_color.vert.glsl".
+    // each other are joined by the compiler, so this builds ".../shaders/vertex_color.vert.glsl".
     Shader shader;
-    if (!shader_load(&shader, BLITZ_SHADER_DIR "/flat_color.vert.glsl",
-                     BLITZ_SHADER_DIR "/flat_color.frag.glsl")) {
+    if (!shader_load(&shader, BLITZ_SHADER_DIR "/vertex_color.vert.glsl",
+                     BLITZ_SHADER_DIR "/vertex_color.frag.glsl")) {
         LOG_ERROR("The shader did not load. The panel will show why; fix the file and press Reload.");
     }
 
-    // Three vertices (x, y, z) in clip space, counter-clockwise: bottom-left, bottom-right, top.
-    float triangle_positions[9] = {
-        -0.5f, -0.5f, 0.0f,
-         0.5f, -0.5f, 0.0f,
-         0.0f,  0.5f, 0.0f,
-    };
-    Mesh triangle;
-    if (!mesh_create(&triangle, triangle_positions, 3)) return 1;
+    // A shape (box, task 1.7) standing on a floor, to look at with the camera.
+    MeshData data;
+    Mesh shape, floor_mesh;
+    geom_box(&data, Vec3{2.0f, 2.0f, 2.0f});
+    if (!mesh_create_from_data(&shape, &data)) return 1;
+    geom_plane(&data, 10.0f, 10.0f, -1.0f);
+    if (!mesh_create_from_data(&floor_mesh, &data)) return 1;
 
     float clear_color[3] = {0.10f, 0.12f, 0.16f};
     bool wireframe = false;
@@ -77,7 +76,16 @@ int main(int, char**) {
         if (shader.program != 0) {
             glPolygonMode(GL_FRONT_AND_BACK, wireframe ? GL_LINE : GL_FILL);
             glUseProgram(shader.program);   // "from now on, draw with this shader program"
-            mesh_draw(&triangle);           // and draw this mesh
+            // The camera matrices go to the shader (they take effect once task 1.9 is done).
+            const float aspect = window.height > 0 ? static_cast<float>(window.width) / static_cast<float>(window.height) : 1.0f;
+            const Mat4 model = mat4_identity();
+            const Mat4 view = camera_view_matrix(&camera);
+            const Mat4 projection = camera_projection_matrix(&camera, aspect);
+            shader_set_mat4(shader.program, "u_model", model.m);
+            shader_set_mat4(shader.program, "u_view", view.m);
+            shader_set_mat4(shader.program, "u_projection", projection.m);
+            mesh_draw(&floor_mesh);
+            mesh_draw(&shape);
             glPolygonMode(GL_FRONT_AND_BACK, GL_FILL);
         }
         // STAGE 1 (step 5+): draw the selected shape with the selected shader and camera here.
@@ -94,7 +102,7 @@ int main(int, char**) {
         ImGui::Separator();
         ImGui::Text("Shader: %s", shader.program != 0 ? "loaded" : "NOT loaded");
 
-        // TODO(step3-C): show the shader state in the panel. Two parts:
+        // show the shader state in the panel. Two parts:
         //   1. A button:  if (ImGui::Button("Reload shaders")) { shader_reload(&shader); }
         //   2. The error text, only when there is one (shader.error[0] != '\0'):
         //        ImGui::TextColored(ImVec4(1.0f, 0.4f, 0.4f, 1.0f), "%s", ...)  for a red title, and
@@ -125,7 +133,8 @@ int main(int, char**) {
 
     // ---- Clean up. OpenGL objects must be freed while the context still exists, so
     // they go BEFORE window_destroy.
-    mesh_destroy(&triangle);
+    mesh_destroy(&shape);
+    mesh_destroy(&floor_mesh);
     shader_destroy(&shader);
     gui_shutdown();
     window_destroy(&window);

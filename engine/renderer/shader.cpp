@@ -123,3 +123,19 @@ void shader_destroy(Shader* s) {
     s->program = 0;
     s->error[0] = '\0';
 }
+
+// Send the matrix to the GPU, and use u_model, u_view and u_projection in
+// shaders/vertex_color.vert.glsl.
+// Idea: a "uniform" is a value that stays the same for every vertex of a draw call. You look up its
+// location by name, then upload 16 floats to it. Our layout is already what OpenGL expects.
+// Done when: test_transform_gl passes; then remove its TODO flag in tests/CMakeLists.txt.
+void shader_set_mat4(unsigned int program, const char* name, const float* matrix) {
+    if (program == 0 || name == nullptr || matrix == nullptr) {
+        return;
+    }
+    const int loc = glGetUniformLocation(program, name);
+    if (loc < 0) {
+        return; // Uniform unused/optimized out or misspelled.
+    }
+    glUniformMatrix4fv(loc, 1, GL_FALSE, matrix);
+}

@@ -14,11 +14,11 @@ Earlier work, done: math library, triangle, shaders from files, camera maths.
 | 1.2 | Wire camera controls into the sandbox (steps in `modules/camera.md`) | AI | manual checklist | code done, visual check pending |
 | 1.3 | Stop near equalling far in the panel, including typed input | AI | unit: projection stays finite | done |
 | 1.4 | `mesh_create` header states only what is checked | AI | GL: bad arguments | done |
-| 1.5 | `todo` test label; migrate module pages to Concept and Technical; script that checks pages and headings | AI | `ctest` | todo |
-| 1.6 | `geom` module: `MeshData` (position, normal, uv, color, indices); indexed drawing | AI | unit and GL | todo |
-| 1.7 | Box generator fills `MeshData` | Dren | counts, indices in range, unit normals | todo |
-| 1.8 | Plane and sphere generators | AI | as 1.7 | todo |
-| 1.9 | Send model, view and projection matrices to the shader | Dren | GL: shape lands on expected pixels | todo |
+| 1.5 | `todo` test label; migrate module pages to Concept and Technical; script that checks pages and headings | AI | `ctest` | `todo` label done; rest pending |
+| 1.6 | `geom` module: `MeshData` (position, normal, uv, color, indices); indexed drawing | AI | unit and GL | done |
+| 1.7 | Box generator fills `MeshData` | Dren | counts, indices in range, unit normals | ready for you |
+| 1.8 | Plane and sphere generators | AI | as 1.7 | plane done, sphere pending |
+| 1.9 | Send model, view and projection matrices to the shader | Dren | GL: shape lands on expected pixels | ready for you |
 | 1.10 | Lit shader (diffuse) | Dren | GL: lit face brighter than unlit | todo |
 | 1.11 | Flat, vertex color and normals shaders; shape and shader dropdowns | AI | GL probes; manual | todo |
 | 1.12 | Shader hot reload | AI | unit: change detection; GL: reload | todo |

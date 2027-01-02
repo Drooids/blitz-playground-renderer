@@ -3,6 +3,8 @@
 
 #include <glad/gl.h>
 
+#include <cstddef>
+
 #include "core/log.h"
 
 bool mesh_create(Mesh* m, const float* positions, int vertex_count) {
@@ -42,6 +44,36 @@ bool mesh_create(Mesh* m, const float* positions, int vertex_count) {
     return true;
 }
 
+bool mesh_create_from_data(Mesh* m, const MeshData* data) {
+    if (!data || data->vertices.empty() || data->indices.empty()) {
+        LOG_ERROR("mesh_create_from_data: no data");
+        return false;
+    }
+    m->vertex_count = static_cast<int>(data->vertices.size());
+    m->index_count = static_cast<int>(data->indices.size());
+
+    glCreateBuffers(1, &m->vbo);
+    glNamedBufferData(m->vbo, static_cast<GLsizeiptr>(data->vertices.size() * sizeof(Vertex)),
+                      data->vertices.data(), GL_STATIC_DRAW);
+    glCreateBuffers(1, &m->ebo);
+    glNamedBufferData(m->ebo, static_cast<GLsizeiptr>(data->indices.size() * sizeof(uint32_t)),
+                      data->indices.data(), GL_STATIC_DRAW);
+
+    glCreateVertexArrays(1, &m->vao);
+    glVertexArrayVertexBuffer(m->vao, 0, m->vbo, 0, sizeof(Vertex));
+    glVertexArrayElementBuffer(m->vao, m->ebo);
+
+    const int components[4] = {3, 3, 2, 3};
+    const size_t offsets[4] = {offsetof(Vertex, position), offsetof(Vertex, normal), offsetof(Vertex, u),
+                               offsetof(Vertex, color)};
+    for (GLuint a = 0; a < 4; ++a) {
+        glVertexArrayAttribFormat(m->vao, a, components[a], GL_FLOAT, GL_FALSE, static_cast<GLuint>(offsets[a]));
+        glVertexArrayAttribBinding(m->vao, a, 0);
+        glEnableVertexArrayAttrib(m->vao, a);
+    }
+    return true;
+}
+
 void mesh_draw(const Mesh* m) {
     // The draw call. Two lines:
     //   1. glBindVertexArray(m->vao)                          - "use these reading instructions"
@@ -50,12 +82,16 @@ void mesh_draw(const Mesh* m) {
     //          the vertex shader for every vertex and the fragment shader for every pixel.
 
     glBindVertexArray(m->vao);
-    glDrawArrays(GL_TRIANGLES, 0, m->vertex_count);
+    if (m->ebo) glDrawElements(GL_TRIANGLES, m->index_count, GL_UNSIGNED_INT, nullptr);
+    else glDrawArrays(GL_TRIANGLES, 0, m->vertex_count);
 }
 
 void mesh_destroy(Mesh* m) {
     if (m->vao) glDeleteVertexArrays(1, &m->vao);
     if (m->vbo) glDeleteBuffers(1, &m->vbo);
+    if (m->ebo) glDeleteBuffers(1, &m->ebo);
+    m->ebo = 0;
+    m->index_count = 0;
     m->vao = 0;
     m->vbo = 0;
     m->vertex_count = 0;

@@ -10,7 +10,7 @@
 # Run only some:   ctest -L unit      ctest -L gl      ctest -R math
 # =============================================================================
 function(blitz_add_test name)
-  cmake_parse_arguments(T "GL" "" "SOURCES;LIBS" ${ARGN})
+  cmake_parse_arguments(T "GL;TODO" "" "SOURCES;LIBS" ${ARGN})
   add_executable(${name} ${T_SOURCES})
   target_include_directories(${name} PRIVATE ${PROJECT_SOURCE_DIR}/tests)
   target_link_libraries(${name} PRIVATE ${T_LIBS})
@@ -21,7 +21,10 @@ function(blitz_add_test name)
   else()
     set(label unit)
   endif()
-  set_tests_properties(${name} PROPERTIES SKIP_RETURN_CODE 77 LABELS ${label})
+  if(T_TODO)
+    list(APPEND label todo)   # unfinished task for Dren: `ctest -LE todo` leaves it out
+  endif()
+  set_tests_properties(${name} PROPERTIES SKIP_RETURN_CODE 77 LABELS "${label}")
   if(BLITZ_SANITIZE AND NOT MSVC)
     # Tell LeakSanitizer to ignore the known third-party start-up allocation (see lsan.supp).
     set_tests_properties(${name} PROPERTIES

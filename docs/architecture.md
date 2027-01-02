@@ -52,14 +52,13 @@ Not built yet. Add each to `tools/module_deps.txt` when its folder is created.
 
 | Module | Stage | May include |
 | --- | --- | --- |
-| `geom` (CPU mesh data) | 1 | `math` |
 | `gen_shapes`, `gen_door` | 2 | `math`, `geom` |
 | `assets` | 3 | `core`, `math`, `geom` |
 | `scene` | 4 | `math`, `geom` |
 | `theme` | 5 | `core`, `math` |
 | `collision` | 7 | `math`, `geom` |
 
-`renderer` will also include `geom`. Apps (`sandbox`, `workbench`, `game`) connect `scene`, `theme` and `renderer`.
+`geom` (may include `math`) exists; `renderer` includes it. Apps (`sandbox`, `workbench`, `game`) connect `scene`, `theme` and `renderer`.
 
 ## One frame, from top to bottom
 

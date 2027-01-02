@@ -3,6 +3,7 @@
 # Lower layers first. A module may include only the modules listed after its name.
 core:
 math:
-renderer: core math
+geom: math
+renderer: core math geom
 gui: core
 camera: math
